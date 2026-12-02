@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Explore software version histories, releases, updates and changelogs across the technology ecosystem.">
+  <title>Version Archive — Every release, in one place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Version Archive home"><span class="brand-mark">V</span><span>VERSION<span class="muted">/</span>ARCHIVE</span></a>
+      <a class="github-link" href="https://github.com/Gitcoder12/Version-Archive" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow"><span class="pulse"></span> THE SOFTWARE RELEASE INDEX</p>
+        <h1>Every version.<br><span>One archive.</span></h1>
+        <p class="hero-copy">Explore the evolution of the software you use. Search releases, inspect changelogs, and trace what changed over time.</p>
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input id="search" type="search" placeholder="Search software, category, or technology…" autocomplete="off" aria-label="Search software">
+          <kbd>SEARCH</kbd>
+        </div>
+        <div class="hero-meta"><span id="software-count">Loading catalogue…</span><span>LIVE RELEASE DATA · PUBLIC SOURCES</span></div>
+      </section>
+
+      <section class="catalog-section">
+        <div class="section-heading"><div><p class="eyebrow">01 / EXPLORE</p><h2>Software catalogue</h2></div><span class="section-note">SELECT A PROJECT TO TRACE ITS RELEASES</span></div>
+        <nav id="categories" class="category-list" aria-label="Filter by category"></nav>
+        <div id="software-grid" class="software-grid" aria-live="polite"><div class="loading">Loading software catalogue…</div></div>
+      </section>
+
+      <section id="release-section" class="release-section hidden">
+        <div class="section-heading"><div><p class="eyebrow">02 / RELEASE TIMELINE</p><h2 id="release-title">Release history</h2><p id="release-description" class="release-description"></p></div><button id="close-releases" class="text-button">← BACK TO CATALOGUE</button></div>
+        <div id="release-status" class="release-status"></div>
+        <div id="release-list" class="release-list"></div>
+      </section>
+    </main>
+
+    <footer><span>VERSION ARCHIVE <span class="muted">©</span> 2026</span><span>DATA PROVIDED BY UPSTREAM PROJECTS · <a href="https://github.com/Gitcoder12/Version-Archive" target="_blank" rel="noreferrer">CONTRIBUTE ↗</a></span></footer>
+  </div>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
