@@ -11,11 +11,11 @@ Version Archive helps developers explore how software evolves over time. Search 
 - Browse paginated public GitHub release history (100 releases per page).\n- View version tags, publication dates, prerelease status, and original notes.\n- Compare two releases side by side using transparent release-note keyword grouping.
 - Open original release notes and source repositories.
 - Lightweight static site — no backend or API key required.
-- GitHub Pages deployment included.
+- GitHub Pages deployment included.\n- Weekly automated snapshots of complete public GitHub release histories.
 
 ## Data coverage
 
-The initial catalogue uses public GitHub repositories and the GitHub Releases API. This is **not yet a complete history of every software product**: projects that publish releases elsewhere, use private distribution channels, or do not create GitHub Releases may have incomplete or unavailable records. Each entry links to its source so users can verify the data.
+The initial catalogue uses public GitHub repositories and the GitHub Releases API. A scheduled GitHub Actions workflow snapshots all paginated public GitHub releases once a week into `data/releases/`; run it manually from the Actions tab to refresh on demand. This is **not yet a complete history of every software product**: projects that publish releases elsewhere, use private distribution channels, or do not create GitHub Releases may have incomplete or unavailable records. Each entry links to its source so users can verify the data.
 
 ## Run locally
 
@@ -52,7 +52,7 @@ Use the canonical upstream repository. The `repository` field powers release ret
 - [x] Paginated GitHub release history (load older releases on demand)\n- [x] Release-note comparison with breaking-change, feature, fix and security keyword groups
 - [x] Release-note links and prerelease labels
 - [x] GitHub Pages deployment workflow
-- [ ] Persistent historical snapshots
+- [x] Weekly automated historical release snapshots
 - [ ] Non-GitHub sources (official APIs and release feeds)
 - [ ] Source-code diffs and semantically validated change summaries
 - [ ] Community-submitted software catalogue
