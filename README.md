@@ -8,7 +8,7 @@ Version Archive helps developers explore how software evolves over time. Search 
 
 - Browse software across programming languages, operating systems, frameworks, databases, developer tools, AI, cloud and applications.
 - Search by product name, category, or description.
-- View recent releases, version tags, publication dates, and prerelease status.
+- Browse paginated public GitHub release history (100 releases per page).\n- View version tags, publication dates, prerelease status, and original notes.\n- Compare two releases side by side using transparent release-note keyword grouping.
 - Open original release notes and source repositories.
 - Lightweight static site — no backend or API key required.
 - GitHub Pages deployment included.
@@ -49,12 +49,12 @@ Use the canonical upstream repository. The `repository` field powers release ret
 
 - [x] Curated software catalogue
 - [x] Search and category filters
-- [x] Live GitHub release history
+- [x] Paginated GitHub release history (load older releases on demand)\n- [x] Release-note comparison with breaking-change, feature, fix and security keyword groups
 - [x] Release-note links and prerelease labels
 - [x] GitHub Pages deployment workflow
 - [ ] Persistent historical snapshots
 - [ ] Non-GitHub sources (official APIs and release feeds)
-- [ ] Version-to-version comparison and change summaries
+- [ ] Source-code diffs and semantically validated change summaries
 - [ ] Community-submitted software catalogue
 
 ## Contributing
