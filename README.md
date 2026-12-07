@@ -1,5 +1,22 @@
 # Version Archive
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Features](#features) | Chapter |
+| 02 · [Data coverage](#data-coverage) | Chapter |
+| 03 · [Run locally](#run-locally) | Chapter |
+| 04 · [Add software](#add-software) | Chapter |
+| 05 · [Roadmap](#roadmap) | Chapter |
+| 06 · [Contributing](#contributing) | Chapter |
+| 07 · [License](#license) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 **A central archive of software versions, release histories, updates, and changelogs across the technology ecosystem.**
 
 Version Archive helps developers explore how software evolves over time. Search a curated catalogue, inspect release tags and dates, compare versions, and open original release notes.
