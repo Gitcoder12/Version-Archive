@@ -1,113 +1,13 @@
 [
   {
-    "name": "Python",
-    "slug": "python",
-    "category": "Programming Languages",
-    "description": "General-purpose programming language.",
-    "repository": "python/cpython",
-    "website": "https://www.python.org/",
-    "icon": "🐍",
-    "releasesUrl": "https://github.com/python/cpython/releases"
-  },
-  {
-    "name": "Node.js",
-    "slug": "node-js",
-    "category": "Programming Languages",
-    "description": "JavaScript runtime built on V8.",
-    "repository": "nodejs/node",
-    "website": "https://nodejs.org/",
-    "icon": "⬢",
-    "releasesUrl": "https://github.com/nodejs/node/releases"
-  },
-  {
-    "name": "Rust",
-    "slug": "rust",
-    "category": "Programming Languages",
-    "description": "A language focused on performance and memory safety.",
-    "repository": "rust-lang/rust",
-    "website": "https://www.rust-lang.org/",
-    "icon": "🦀",
-    "releasesUrl": "https://github.com/rust-lang/rust/releases"
-  },
-  {
-    "name": "Go",
-    "slug": "go",
-    "category": "Programming Languages",
-    "description": "Open-source language designed for simple, reliable software.",
-    "repository": "golang/go",
-    "website": "https://go.dev/",
-    "icon": "🐹",
-    "releasesUrl": "https://github.com/golang/go/releases"
-  },
-  {
-    "name": "TypeScript",
-    "slug": "typescript",
-    "category": "Programming Languages",
-    "description": "Typed JavaScript for scalable applications.",
-    "repository": "microsoft/TypeScript",
-    "website": "https://www.typescriptlang.org/",
-    "icon": "TS",
-    "releasesUrl": "https://github.com/microsoft/TypeScript/releases"
-  },
-  {
-    "name": "Visual Studio Code",
-    "slug": "visual-studio-code",
-    "category": "Developer Tools",
-    "description": "Code editor with debugging and extension support.",
-    "repository": "microsoft/vscode",
-    "website": "https://code.visualstudio.com/",
-    "icon": "⌘",
-    "releasesUrl": "https://github.com/microsoft/vscode/releases"
-  },
-  {
-    "name": "Git",
-    "slug": "git",
-    "category": "Developer Tools",
-    "description": "Distributed version control system.",
-    "repository": "git/git",
-    "website": "https://git-scm.com/",
-    "icon": "⑂",
-    "releasesUrl": "https://github.com/git/git/releases"
-  },
-  {
-    "name": "Neovim",
-    "slug": "neovim",
-    "category": "Developer Tools",
-    "description": "Hyperextensible Vim-based text editor.",
-    "repository": "neovim/neovim",
-    "website": "https://neovim.io/",
-    "icon": "N",
-    "releasesUrl": "https://github.com/neovim/neovim/releases"
-  },
-  {
-    "name": "Docker Engine",
-    "slug": "docker-engine",
-    "category": "Cloud & DevOps",
-    "description": "Container runtime and tooling.",
-    "repository": "moby/moby",
-    "website": "https://www.docker.com/",
-    "icon": "🐳",
-    "releasesUrl": "https://github.com/moby/moby/releases"
-  },
-  {
-    "name": "Kubernetes",
-    "slug": "kubernetes",
-    "category": "Cloud & DevOps",
-    "description": "System for automating deployment and scaling of containers.",
-    "repository": "kubernetes/kubernetes",
-    "website": "https://kubernetes.io/",
-    "icon": "☸",
-    "releasesUrl": "https://github.com/kubernetes/kubernetes/releases"
-  },
-  {
-    "name": "Terraform",
-    "slug": "terraform",
-    "category": "Cloud & DevOps",
-    "description": "Infrastructure as code tool.",
-    "repository": "hashicorp/terraform",
-    "website": "https://developer.hashicorp.com/terraform",
-    "icon": "⌘",
-    "releasesUrl": "https://github.com/hashicorp/terraform/releases"
+    "name": "Angular",
+    "slug": "angular",
+    "category": "Frameworks & Libraries",
+    "description": "Web application platform.",
+    "repository": "angular/angular",
+    "website": "https://angular.dev/",
+    "icon": "A",
+    "releasesUrl": "https://github.com/angular/angular/releases"
   },
   {
     "name": "Ansible",
@@ -120,146 +20,6 @@
     "releasesUrl": "https://github.com/ansible/ansible/releases"
   },
   {
-    "name": "React",
-    "slug": "react",
-    "category": "Frameworks & Libraries",
-    "description": "Library for building web user interfaces.",
-    "repository": "facebook/react",
-    "website": "https://react.dev/",
-    "icon": "⚛",
-    "releasesUrl": "https://github.com/facebook/react/releases"
-  },
-  {
-    "name": "Angular",
-    "slug": "angular",
-    "category": "Frameworks & Libraries",
-    "description": "Web application platform.",
-    "repository": "angular/angular",
-    "website": "https://angular.dev/",
-    "icon": "A",
-    "releasesUrl": "https://github.com/angular/angular/releases"
-  },
-  {
-    "name": "Vue",
-    "slug": "vue",
-    "category": "Frameworks & Libraries",
-    "description": "Progressive JavaScript framework.",
-    "repository": "vuejs/core",
-    "website": "https://vuejs.org/",
-    "icon": "V",
-    "releasesUrl": "https://github.com/vuejs/core/releases"
-  },
-  {
-    "name": "Django",
-    "slug": "django",
-    "category": "Frameworks & Libraries",
-    "description": "High-level Python web framework.",
-    "repository": "django/django",
-    "website": "https://www.djangoproject.com/",
-    "icon": "D",
-    "releasesUrl": "https://github.com/django/django/releases"
-  },
-  {
-    "name": "FastAPI",
-    "slug": "fastapi",
-    "category": "Frameworks & Libraries",
-    "description": "Modern Python framework for APIs.",
-    "repository": "fastapi/fastapi",
-    "website": "https://fastapi.tiangolo.com/",
-    "icon": "F",
-    "releasesUrl": "https://github.com/fastapi/fastapi/releases"
-  },
-  {
-    "name": "Next.js",
-    "slug": "next-js",
-    "category": "Frameworks & Libraries",
-    "description": "React framework for web applications.",
-    "repository": "vercel/next.js",
-    "website": "https://nextjs.org/",
-    "icon": "N",
-    "releasesUrl": "https://github.com/vercel/next.js/releases"
-  },
-  {
-    "name": "PostgreSQL",
-    "slug": "postgresql",
-    "category": "Databases",
-    "description": "Open-source relational database.",
-    "repository": "postgres/postgres",
-    "website": "https://www.postgresql.org/",
-    "icon": "🐘",
-    "releasesUrl": "https://github.com/postgres/postgres/releases"
-  },
-  {
-    "name": "MySQL",
-    "slug": "mysql",
-    "category": "Databases",
-    "description": "Popular open-source relational database.",
-    "repository": "mysql/mysql-server",
-    "website": "https://www.mysql.com/",
-    "icon": "M",
-    "releasesUrl": "https://github.com/mysql/mysql-server/releases"
-  },
-  {
-    "name": "Redis",
-    "slug": "redis",
-    "category": "Databases",
-    "description": "In-memory data store and cache.",
-    "repository": "redis/redis",
-    "website": "https://redis.io/",
-    "icon": "R",
-    "releasesUrl": "https://github.com/redis/redis/releases"
-  },
-  {
-    "name": "MongoDB",
-    "slug": "mongodb",
-    "category": "Databases",
-    "description": "Document-oriented database platform.",
-    "repository": "mongodb/mongo",
-    "website": "https://www.mongodb.com/",
-    "icon": "🍃",
-    "releasesUrl": "https://github.com/mongodb/mongo/releases"
-  },
-  {
-    "name": "PyTorch",
-    "slug": "pytorch",
-    "category": "AI & Machine Learning",
-    "description": "Open-source machine learning framework.",
-    "repository": "pytorch/pytorch",
-    "website": "https://pytorch.org/",
-    "icon": "◉",
-    "releasesUrl": "https://github.com/pytorch/pytorch/releases"
-  },
-  {
-    "name": "TensorFlow",
-    "slug": "tensorflow",
-    "category": "AI & Machine Learning",
-    "description": "Machine learning platform.",
-    "repository": "tensorflow/tensorflow",
-    "website": "https://www.tensorflow.org/",
-    "icon": "TF",
-    "releasesUrl": "https://github.com/tensorflow/tensorflow/releases"
-  },
-  {
-    "name": "Ollama",
-    "slug": "ollama",
-    "category": "AI & Machine Learning",
-    "description": "Run and manage large language models locally.",
-    "repository": "ollama/ollama",
-    "website": "https://ollama.com/",
-    "icon": "◌",
-    "releasesUrl": "https://github.com/ollama/ollama/releases"
-  },
-  {
-    "name": "Transformers",
-    "slug": "transformers",
-    "category": "AI & Machine Learning",
-    "description": "Machine learning models and tools from Hugging Face.",
-    "repository": "huggingface/transformers",
-    "website": "https://huggingface.co/docs/transformers",
-    "icon": "🤗",
-    "releasesUrl": "https://github.com/huggingface/transformers/releases"
-  },
-  {
     "name": "Blender",
     "slug": "blender",
     "category": "Creative Software",
@@ -268,66 +28,6 @@
     "website": "https://www.blender.org/",
     "icon": "◇",
     "releasesUrl": "https://github.com/blender/blender/releases"
-  },
-  {
-    "name": "GIMP",
-    "slug": "gimp",
-    "category": "Creative Software",
-    "description": "Open-source image editor.",
-    "repository": "GNOME/gimp",
-    "website": "https://www.gimp.org/",
-    "icon": "G",
-    "releasesUrl": "https://github.com/GNOME/gimp/releases"
-  },
-  {
-    "name": "OBS Studio",
-    "slug": "obs-studio",
-    "category": "Creative Software",
-    "description": "Software for video recording and live streaming.",
-    "repository": "obsproject/obs-studio",
-    "website": "https://obsproject.com/",
-    "icon": "◉",
-    "releasesUrl": "https://github.com/obsproject/obs-studio/releases"
-  },
-  {
-    "name": "Linux kernel",
-    "slug": "linux-kernel",
-    "category": "Operating Systems",
-    "description": "Core of the Linux operating system.",
-    "repository": "torvalds/linux",
-    "website": "https://kernel.org/",
-    "icon": "🐧",
-    "releasesUrl": "https://github.com/torvalds/linux/releases"
-  },
-  {
-    "name": "Ubuntu",
-    "slug": "ubuntu",
-    "category": "Operating Systems",
-    "description": "Linux distribution for desktops and servers.",
-    "repository": "canonical/ubuntu",
-    "website": "https://ubuntu.com/",
-    "icon": "◉",
-    "releasesUrl": "https://github.com/canonical/ubuntu/releases"
-  },
-  {
-    "name": "OpenSSL",
-    "slug": "openssl",
-    "category": "Security & Networking",
-    "description": "Toolkit for TLS and cryptography.",
-    "repository": "openssl/openssl",
-    "website": "https://www.openssl.org/",
-    "icon": "🔒",
-    "releasesUrl": "https://github.com/openssl/openssl/releases"
-  },
-  {
-    "name": "Wireshark",
-    "slug": "wireshark",
-    "category": "Security & Networking",
-    "description": "Network protocol analyzer.",
-    "repository": "wireshark/wireshark",
-    "website": "https://www.wireshark.org/",
-    "icon": "◈",
-    "releasesUrl": "https://github.com/wireshark/wireshark/releases"
   },
   {
     "name": "curl",
@@ -340,14 +40,74 @@
     "releasesUrl": "https://github.com/curl/curl/releases"
   },
   {
-    "name": "VLC",
-    "slug": "vlc",
-    "category": "Applications",
-    "description": "Cross-platform media player.",
-    "repository": "videolan/vlc",
-    "website": "https://www.videolan.org/vlc/",
-    "icon": "▶",
-    "releasesUrl": "https://github.com/videolan/vlc/releases"
+    "name": "Django",
+    "slug": "django",
+    "category": "Frameworks & Libraries",
+    "description": "High-level Python web framework.",
+    "repository": "django/django",
+    "website": "https://www.djangoproject.com/",
+    "icon": "D",
+    "releasesUrl": "https://github.com/django/django/releases"
+  },
+  {
+    "name": "Docker Engine",
+    "slug": "docker-engine",
+    "category": "Cloud & DevOps",
+    "description": "Container runtime and tooling.",
+    "repository": "moby/moby",
+    "website": "https://www.docker.com/",
+    "icon": "🐳",
+    "releasesUrl": "https://github.com/moby/moby/releases"
+  },
+  {
+    "name": "FastAPI",
+    "slug": "fastapi",
+    "category": "Frameworks & Libraries",
+    "description": "Modern Python framework for APIs.",
+    "repository": "fastapi/fastapi",
+    "website": "https://fastapi.tiangolo.com/",
+    "icon": "F",
+    "releasesUrl": "https://github.com/fastapi/fastapi/releases"
+  },
+  {
+    "name": "GIMP",
+    "slug": "gimp",
+    "category": "Creative Software",
+    "description": "Open-source image editor.",
+    "repository": "GNOME/gimp",
+    "website": "https://www.gimp.org/",
+    "icon": "G",
+    "releasesUrl": "https://github.com/GNOME/gimp/releases"
+  },
+  {
+    "name": "Git",
+    "slug": "git",
+    "category": "Developer Tools",
+    "description": "Distributed version control system.",
+    "repository": "git/git",
+    "website": "https://git-scm.com/",
+    "icon": "⑂",
+    "releasesUrl": "https://github.com/git/git/releases"
+  },
+  {
+    "name": "Go",
+    "slug": "go",
+    "category": "Programming Languages",
+    "description": "Open-source language designed for simple, reliable software.",
+    "repository": "golang/go",
+    "website": "https://go.dev/",
+    "icon": "🐹",
+    "releasesUrl": "https://github.com/golang/go/releases"
+  },
+  {
+    "name": "Kubernetes",
+    "slug": "kubernetes",
+    "category": "Cloud & DevOps",
+    "description": "System for automating deployment and scaling of containers.",
+    "repository": "kubernetes/kubernetes",
+    "website": "https://kubernetes.io/",
+    "icon": "☸",
+    "releasesUrl": "https://github.com/kubernetes/kubernetes/releases"
   },
   {
     "name": "LibreOffice",
@@ -358,5 +118,245 @@
     "website": "https://www.libreoffice.org/",
     "icon": "▤",
     "releasesUrl": "https://github.com/LibreOffice/core/releases"
+  },
+  {
+    "name": "Linux kernel",
+    "slug": "linux-kernel",
+    "category": "Operating Systems",
+    "description": "Core of the Linux operating system.",
+    "repository": "torvalds/linux",
+    "website": "https://kernel.org/",
+    "icon": "🐧",
+    "releasesUrl": "https://github.com/torvalds/linux/releases"
+  },
+  {
+    "name": "MongoDB",
+    "slug": "mongodb",
+    "category": "Databases",
+    "description": "Document-oriented database platform.",
+    "repository": "mongodb/mongo",
+    "website": "https://www.mongodb.com/",
+    "icon": "🍃",
+    "releasesUrl": "https://github.com/mongodb/mongo/releases"
+  },
+  {
+    "name": "MySQL",
+    "slug": "mysql",
+    "category": "Databases",
+    "description": "Popular open-source relational database.",
+    "repository": "mysql/mysql-server",
+    "website": "https://www.mysql.com/",
+    "icon": "M",
+    "releasesUrl": "https://github.com/mysql/mysql-server/releases"
+  },
+  {
+    "name": "Neovim",
+    "slug": "neovim",
+    "category": "Developer Tools",
+    "description": "Hyperextensible Vim-based text editor.",
+    "repository": "neovim/neovim",
+    "website": "https://neovim.io/",
+    "icon": "N",
+    "releasesUrl": "https://github.com/neovim/neovim/releases"
+  },
+  {
+    "name": "Next.js",
+    "slug": "next-js",
+    "category": "Frameworks & Libraries",
+    "description": "React framework for web applications.",
+    "repository": "vercel/next.js",
+    "website": "https://nextjs.org/",
+    "icon": "N",
+    "releasesUrl": "https://github.com/vercel/next.js/releases"
+  },
+  {
+    "name": "Node.js",
+    "slug": "node-js",
+    "category": "Programming Languages",
+    "description": "JavaScript runtime built on V8.",
+    "repository": "nodejs/node",
+    "website": "https://nodejs.org/",
+    "icon": "⬢",
+    "releasesUrl": "https://github.com/nodejs/node/releases"
+  },
+  {
+    "name": "OBS Studio",
+    "slug": "obs-studio",
+    "category": "Creative Software",
+    "description": "Software for video recording and live streaming.",
+    "repository": "obsproject/obs-studio",
+    "website": "https://obsproject.com/",
+    "icon": "◉",
+    "releasesUrl": "https://github.com/obsproject/obs-studio/releases"
+  },
+  {
+    "name": "Ollama",
+    "slug": "ollama",
+    "category": "AI & Machine Learning",
+    "description": "Run and manage large language models locally.",
+    "repository": "ollama/ollama",
+    "website": "https://ollama.com/",
+    "icon": "◌",
+    "releasesUrl": "https://github.com/ollama/ollama/releases"
+  },
+  {
+    "name": "OpenSSL",
+    "slug": "openssl",
+    "category": "Security & Networking",
+    "description": "Toolkit for TLS and cryptography.",
+    "repository": "openssl/openssl",
+    "website": "https://www.openssl.org/",
+    "icon": "🔒",
+    "releasesUrl": "https://github.com/openssl/openssl/releases"
+  },
+  {
+    "name": "PostgreSQL",
+    "slug": "postgresql",
+    "category": "Databases",
+    "description": "Open-source relational database.",
+    "repository": "postgres/postgres",
+    "website": "https://www.postgresql.org/",
+    "icon": "🐘",
+    "releasesUrl": "https://github.com/postgres/postgres/releases"
+  },
+  {
+    "name": "Python",
+    "slug": "python",
+    "category": "Programming Languages",
+    "description": "General-purpose programming language.",
+    "repository": "python/cpython",
+    "website": "https://www.python.org/",
+    "icon": "🐍",
+    "releasesUrl": "https://github.com/python/cpython/releases"
+  },
+  {
+    "name": "PyTorch",
+    "slug": "pytorch",
+    "category": "AI & Machine Learning",
+    "description": "Open-source machine learning framework.",
+    "repository": "pytorch/pytorch",
+    "website": "https://pytorch.org/",
+    "icon": "◉",
+    "releasesUrl": "https://github.com/pytorch/pytorch/releases"
+  },
+  {
+    "name": "React",
+    "slug": "react",
+    "category": "Frameworks & Libraries",
+    "description": "Library for building web user interfaces.",
+    "repository": "facebook/react",
+    "website": "https://react.dev/",
+    "icon": "⚛",
+    "releasesUrl": "https://github.com/facebook/react/releases"
+  },
+  {
+    "name": "Redis",
+    "slug": "redis",
+    "category": "Databases",
+    "description": "In-memory data store and cache.",
+    "repository": "redis/redis",
+    "website": "https://redis.io/",
+    "icon": "R",
+    "releasesUrl": "https://github.com/redis/redis/releases"
+  },
+  {
+    "name": "Rust",
+    "slug": "rust",
+    "category": "Programming Languages",
+    "description": "A language focused on performance and memory safety.",
+    "repository": "rust-lang/rust",
+    "website": "https://www.rust-lang.org/",
+    "icon": "🦀",
+    "releasesUrl": "https://github.com/rust-lang/rust/releases"
+  },
+  {
+    "name": "TensorFlow",
+    "slug": "tensorflow",
+    "category": "AI & Machine Learning",
+    "description": "Machine learning platform.",
+    "repository": "tensorflow/tensorflow",
+    "website": "https://www.tensorflow.org/",
+    "icon": "TF",
+    "releasesUrl": "https://github.com/tensorflow/tensorflow/releases"
+  },
+  {
+    "name": "Terraform",
+    "slug": "terraform",
+    "category": "Cloud & DevOps",
+    "description": "Infrastructure as code tool.",
+    "repository": "hashicorp/terraform",
+    "website": "https://developer.hashicorp.com/terraform",
+    "icon": "⌘",
+    "releasesUrl": "https://github.com/hashicorp/terraform/releases"
+  },
+  {
+    "name": "Transformers",
+    "slug": "transformers",
+    "category": "AI & Machine Learning",
+    "description": "Machine learning models and tools from Hugging Face.",
+    "repository": "huggingface/transformers",
+    "website": "https://huggingface.co/docs/transformers",
+    "icon": "🤗",
+    "releasesUrl": "https://github.com/huggingface/transformers/releases"
+  },
+  {
+    "name": "TypeScript",
+    "slug": "typescript",
+    "category": "Programming Languages",
+    "description": "Typed JavaScript for scalable applications.",
+    "repository": "microsoft/TypeScript",
+    "website": "https://www.typescriptlang.org/",
+    "icon": "TS",
+    "releasesUrl": "https://github.com/microsoft/TypeScript/releases"
+  },
+  {
+    "name": "Ubuntu",
+    "slug": "ubuntu",
+    "category": "Operating Systems",
+    "description": "Linux distribution for desktops and servers.",
+    "repository": "canonical/ubuntu",
+    "website": "https://ubuntu.com/",
+    "icon": "◉",
+    "releasesUrl": "https://github.com/canonical/ubuntu/releases"
+  },
+  {
+    "name": "Visual Studio Code",
+    "slug": "visual-studio-code",
+    "category": "Developer Tools",
+    "description": "Code editor with debugging and extension support.",
+    "repository": "microsoft/vscode",
+    "website": "https://code.visualstudio.com/",
+    "icon": "⌘",
+    "releasesUrl": "https://github.com/microsoft/vscode/releases"
+  },
+  {
+    "name": "VLC",
+    "slug": "vlc",
+    "category": "Applications",
+    "description": "Cross-platform media player.",
+    "repository": "videolan/vlc",
+    "website": "https://www.videolan.org/vlc/",
+    "icon": "▶",
+    "releasesUrl": "https://github.com/videolan/vlc/releases"
+  },
+  {
+    "name": "Vue",
+    "slug": "vue",
+    "category": "Frameworks & Libraries",
+    "description": "Progressive JavaScript framework.",
+    "repository": "vuejs/core",
+    "website": "https://vuejs.org/",
+    "icon": "V",
+    "releasesUrl": "https://github.com/vuejs/core/releases"
+  },
+  {
+    "name": "Wireshark",
+    "slug": "wireshark",
+    "category": "Security & Networking",
+    "description": "Network protocol analyzer.",
+    "repository": "wireshark/wireshark",
+    "website": "https://www.wireshark.org/",
+    "icon": "◈",
+    "releasesUrl": "https://github.com/wireshark/wireshark/releases"
   }
 ]
