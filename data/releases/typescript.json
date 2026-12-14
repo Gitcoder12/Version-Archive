@@ -1,7 +1,7 @@
 {
   "software": "TypeScript",
   "repository": "microsoft/TypeScript",
-  "fetched_at": "2026-12-07T13:53:04Z",
+  "fetched_at": "2026-12-14T19:45:02Z",
   "release_count": 222,
   "releases": [
     {
@@ -39,7 +39,7 @@
       "immutable": false,
       "prerelease": true,
       "created_at": "2026-12-03T23:48:19Z",
-      "updated_at": "2026-12-04T18:26:15Z",
+      "updated_at": "2026-12-08T23:59:02Z",
       "published_at": "2026-12-04T18:25:42Z",
       "assets": [
         {
@@ -73,7 +73,7 @@
           "state": "uploaded",
           "size": 10976586,
           "digest": "sha256:32d78a721368c032df8b9c3ce3f652692638650215b978870bcb271ec27b7ad7",
-          "download_count": 16,
+          "download_count": 40,
           "created_at": "2026-12-04T18:25:54Z",
           "updated_at": "2026-12-04T18:25:55Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-aix-ppc64.tgz"
@@ -109,7 +109,7 @@
           "state": "uploaded",
           "size": 10734680,
           "digest": "sha256:4d5248fc8a9e41b07850c9cbcf8b806e676c3a6f7ca2022d119cbde1267a0e96",
-          "download_count": 17,
+          "download_count": 40,
           "created_at": "2026-12-04T18:25:55Z",
           "updated_at": "2026-12-04T18:25:56Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-android-arm64.tgz"
@@ -145,7 +145,7 @@
           "state": "uploaded",
           "size": 10646689,
           "digest": "sha256:d214f5a245addc79c3199f86df40eff1a4099c84feb855b6e8f147fac1e1807b",
-          "download_count": 17,
+          "download_count": 45,
           "created_at": "2026-12-04T18:25:53Z",
           "updated_at": "2026-12-04T18:25:53Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-darwin-arm64.tgz"
@@ -181,7 +181,7 @@
           "state": "uploaded",
           "size": 11602729,
           "digest": "sha256:0dea3d5355fab94137d499d48ad5b8aaccecdcaece0cf8cdd9935a1df871d331",
-          "download_count": 18,
+          "download_count": 43,
           "created_at": "2026-12-04T18:25:51Z",
           "updated_at": "2026-12-04T18:25:52Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-darwin-x64.tgz"
@@ -217,7 +217,7 @@
           "state": "uploaded",
           "size": 10184058,
           "digest": "sha256:e3c1c84f12fc39e9c4ded608c8b4ed8cb7e00dbe784f294ca96b43cdbf28bc73",
-          "download_count": 16,
+          "download_count": 41,
           "created_at": "2026-12-04T18:25:57Z",
           "updated_at": "2026-12-04T18:25:57Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-freebsd-arm64.tgz"
@@ -253,7 +253,7 @@
           "state": "uploaded",
           "size": 11128330,
           "digest": "sha256:b0780819061963c0d428dbb8b33c2dcf841cfd7fcff241883f611588aab44dd5",
-          "download_count": 16,
+          "download_count": 38,
           "created_at": "2026-12-04T18:25:58Z",
           "updated_at": "2026-12-04T18:25:59Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-freebsd-x64.tgz"
@@ -289,7 +289,7 @@
           "state": "uploaded",
           "size": 10430522,
           "digest": "sha256:99ee01be3fc422e166fa287bb0c9ffe17828db2abee86dc9c8bfd2251d0668f9",
-          "download_count": 17,
+          "download_count": 39,
           "created_at": "2026-12-04T18:25:49Z",
           "updated_at": "2026-12-04T18:25:49Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-arm.tgz"
@@ -325,7 +325,7 @@
           "state": "uploaded",
           "size": 10221874,
           "digest": "sha256:a73e133d52bdd1b5c7de3fbe05dc893959130e9846cf99722cd7c1689b203899",
-          "download_count": 16,
+          "download_count": 45,
           "created_at": "2026-12-04T18:25:50Z",
           "updated_at": "2026-12-04T18:25:51Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-arm64.tgz"
@@ -361,7 +361,7 @@
           "state": "uploaded",
           "size": 10652291,
           "digest": "sha256:de8270779d20992cf910683f43ffd4491768d22c967766d7630b2fca48ccba1c",
-          "download_count": 15,
+          "download_count": 39,
           "created_at": "2026-12-04T18:25:59Z",
           "updated_at": "2026-12-04T18:26:00Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-loong64.tgz"
@@ -397,7 +397,7 @@
           "state": "uploaded",
           "size": 9885002,
           "digest": "sha256:55a1082851c1b19482bf05bbe3a923b5bc80b9025b024d863b5ecebb0b244476",
-          "download_count": 17,
+          "download_count": 42,
           "created_at": "2026-12-04T18:26:01Z",
           "updated_at": "2026-12-04T18:26:01Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-mips64el.tgz"
@@ -433,7 +433,7 @@
           "state": "uploaded",
           "size": 10301823,
           "digest": "sha256:c6e61890a99eb2aa086977fb363fbac3b745b79cca62960d2cd1956205fed26b",
-          "download_count": 16,
+          "download_count": 42,
           "created_at": "2026-12-04T18:26:02Z",
           "updated_at": "2026-12-04T18:26:03Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-ppc64.tgz"
@@ -469,7 +469,7 @@
           "state": "uploaded",
           "size": 10579859,
           "digest": "sha256:679a7f7f484b2dfee0137822e34647a135d2ebba41bd1b3548240e9c98c7c0f9",
-          "download_count": 15,
+          "download_count": 39,
           "created_at": "2026-12-04T18:26:03Z",
           "updated_at": "2026-12-04T18:26:04Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-riscv64.tgz"
@@ -505,7 +505,7 @@
           "state": "uploaded",
           "size": 10820138,
           "digest": "sha256:8d43cb27be72cdf1a98e61bf8373caec16319bbe93884f306d355b2c720b0d2f",
-          "download_count": 17,
+          "download_count": 42,
           "created_at": "2026-12-04T18:26:05Z",
           "updated_at": "2026-12-04T18:26:06Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-s390x.tgz"
@@ -541,7 +541,7 @@
           "state": "uploaded",
           "size": 11169080,
           "digest": "sha256:8eb10a9f1658d08273b3116eee971105179a6e27becfb223ba56b1f31ffe6095",
-          "download_count": 17,
+          "download_count": 61,
           "created_at": "2026-12-04T18:25:47Z",
           "updated_at": "2026-12-04T18:25:47Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-linux-x64.tgz"
@@ -577,7 +577,7 @@
           "state": "uploaded",
           "size": 10166561,
           "digest": "sha256:ff8c287757d07e2b790d35ba69ff2daf9695ad981236abad7abb26316182b93c",
-          "download_count": 17,
+          "download_count": 42,
           "created_at": "2026-12-04T18:26:06Z",
           "updated_at": "2026-12-04T18:26:07Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-netbsd-arm64.tgz"
@@ -613,7 +613,7 @@
           "state": "uploaded",
           "size": 11107596,
           "digest": "sha256:76f145a38ca91680dabe5b9778122ba023f25b242c3573f8388a2450580dd99e",
-          "download_count": 17,
+          "download_count": 38,
           "created_at": "2026-12-04T18:26:08Z",
           "updated_at": "2026-12-04T18:26:09Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-netbsd-x64.tgz"
@@ -649,7 +649,7 @@
           "state": "uploaded",
           "size": 10176584,
           "digest": "sha256:8758be9c8da7895a03120b71619115683c28d9ecf5ec778b6aa629fae167cf4e",
-          "download_count": 17,
+          "download_count": 43,
           "created_at": "2026-12-04T18:26:09Z",
           "updated_at": "2026-12-04T18:26:10Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-openbsd-arm64.tgz"
@@ -685,7 +685,7 @@
           "state": "uploaded",
           "size": 11116775,
           "digest": "sha256:afd5466976c071ccc93df1ffc022251731d7c377887db9014148217d7e5aee51",
-          "download_count": 16,
+          "download_count": 39,
           "created_at": "2026-12-04T18:26:11Z",
           "updated_at": "2026-12-04T18:26:11Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-openbsd-x64.tgz"
@@ -721,7 +721,7 @@
           "state": "uploaded",
           "size": 11094211,
           "digest": "sha256:fc76589458b2e84925a6dfb541b72aa2e2bda7e2925006f0674137f66f3e2383",
-          "download_count": 17,
+          "download_count": 42,
           "created_at": "2026-12-04T18:26:12Z",
           "updated_at": "2026-12-04T18:26:12Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-sunos-x64.tgz"
@@ -757,7 +757,7 @@
           "state": "uploaded",
           "size": 14116552,
           "digest": "sha256:afe485331a034d80dd8f37da8e7bb2487b9e637ce324f432c73ff3a09e419676",
-          "download_count": 20,
+          "download_count": 47,
           "created_at": "2026-12-04T18:26:13Z",
           "updated_at": "2026-12-04T18:26:14Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-wasip1-wasm.tgz"
@@ -793,7 +793,7 @@
           "state": "uploaded",
           "size": 10235508,
           "digest": "sha256:5554b78fef42c53a02bbc5e827791b4e54feafa1eb5de5894354bf49a590cda4",
-          "download_count": 17,
+          "download_count": 40,
           "created_at": "2026-12-04T18:25:45Z",
           "updated_at": "2026-12-04T18:25:46Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-win32-arm64.tgz"
@@ -829,7 +829,7 @@
           "state": "uploaded",
           "size": 11280985,
           "digest": "sha256:9bb71b789b0c2bf38dfe442732000cf4a0ea6bff33e33678707d60ab1c0a0379",
-          "download_count": 19,
+          "download_count": 52,
           "created_at": "2026-12-04T18:25:44Z",
           "updated_at": "2026-12-04T18:25:45Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript-win32-x64.tgz"
@@ -865,7 +865,7 @@
           "state": "uploaded",
           "size": 605690,
           "digest": "sha256:a66aa27ce3029e640a10ad17c23ef3f7d45459d1408d1dc08a4fa59eb0d52712",
-          "download_count": 15,
+          "download_count": 37,
           "created_at": "2026-12-04T18:26:15Z",
           "updated_at": "2026-12-04T18:26:15Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-rc/typescript.tgz"
@@ -873,18 +873,18 @@
       ],
       "tarball_url": "https://api.github.com/repos/microsoft/TypeScript/tarball/v7.1-rc",
       "zipball_url": "https://api.github.com/repos/microsoft/TypeScript/zipball/v7.1-rc",
-      "body": "Downloads are available on [npm](https://www.npmjs.com/package/typescript/v/7.1.1-rc).",
+      "body": "Release notes: https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/\r\n\r\nDownloads are available on [npm](https://www.npmjs.com/package/typescript/v/7.1.1-rc).",
       "reactions": {
         "url": "https://api.github.com/repos/microsoft/TypeScript/releases/469552734/reactions",
-        "total_count": 58,
-        "+1": 8,
+        "total_count": 94,
+        "+1": 16,
         "-1": 0,
-        "laugh": 1,
-        "hooray": 25,
+        "laugh": 2,
+        "hooray": 35,
         "confused": 0,
-        "heart": 6,
-        "rocket": 15,
-        "eyes": 3
+        "heart": 12,
+        "rocket": 23,
+        "eyes": 6
       }
     },
     {
@@ -956,7 +956,7 @@
           "state": "uploaded",
           "size": 9831144,
           "digest": "sha256:d7d5c938d506c5753af3ae3e62faf0067ff2c2215ce84768b4a5b611f523c383",
-          "download_count": 159,
+          "download_count": 166,
           "created_at": "2026-11-06T16:43:25Z",
           "updated_at": "2026-11-06T16:43:26Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-alpine-arm64.vsix"
@@ -992,7 +992,7 @@
           "state": "uploaded",
           "size": 10606437,
           "digest": "sha256:a8d4435cf2abf84a0be82527edd52e4dc138140f0cdf360bb89b239894e7f6e4",
-          "download_count": 155,
+          "download_count": 160,
           "created_at": "2026-11-06T16:43:28Z",
           "updated_at": "2026-11-06T16:43:29Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-alpine-x64.vsix"
@@ -1028,7 +1028,7 @@
           "state": "uploaded",
           "size": 10203294,
           "digest": "sha256:5c109385db6235fea538c303168266ae54036d839dfd5571c9f59daaea8ccde1",
-          "download_count": 151,
+          "download_count": 159,
           "created_at": "2026-11-06T16:43:31Z",
           "updated_at": "2026-11-06T16:43:32Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-darwin-arm64.vsix"
@@ -1064,7 +1064,7 @@
           "state": "uploaded",
           "size": 10993182,
           "digest": "sha256:84338ddb305b47d92976b81cefaa3d79069ba0d624750da644ef8180264c1b42",
-          "download_count": 152,
+          "download_count": 158,
           "created_at": "2026-11-06T16:43:33Z",
           "updated_at": "2026-11-06T16:43:34Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-darwin-x64.vsix"
@@ -1100,7 +1100,7 @@
           "state": "uploaded",
           "size": 9831144,
           "digest": "sha256:0edce174a2f2a945c5dd281fb16ba3cbf874549123d8c95e6bbf6eb8263a9b0f",
-          "download_count": 144,
+          "download_count": 150,
           "created_at": "2026-11-06T16:43:35Z",
           "updated_at": "2026-11-06T16:43:36Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-linux-arm64.vsix"
@@ -1136,7 +1136,7 @@
           "state": "uploaded",
           "size": 10051723,
           "digest": "sha256:7eb25eb8299ed32e349cd7582a271a9ca45bb3c5a8414b63e17f2a32e3e73ca7",
-          "download_count": 151,
+          "download_count": 158,
           "created_at": "2026-11-06T16:43:37Z",
           "updated_at": "2026-11-06T16:43:38Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-linux-armhf.vsix"
@@ -1172,7 +1172,7 @@
           "state": "uploaded",
           "size": 10606437,
           "digest": "sha256:b337274bc4c275e4acb51e0bc06bc29e3e8b2b61e9e5da165988f81164b16967",
-          "download_count": 159,
+          "download_count": 175,
           "created_at": "2026-11-06T16:43:38Z",
           "updated_at": "2026-11-06T16:43:39Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-linux-x64.vsix"
@@ -1208,7 +1208,7 @@
           "state": "uploaded",
           "size": 9833203,
           "digest": "sha256:b6a0a9770250558e59b31e9ed6b6ae3811814a75a9041eb00e33d42e249ca3a9",
-          "download_count": 158,
+          "download_count": 163,
           "created_at": "2026-11-06T16:43:40Z",
           "updated_at": "2026-11-06T16:43:41Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-win32-arm64.vsix"
@@ -1244,7 +1244,7 @@
           "state": "uploaded",
           "size": 10710632,
           "digest": "sha256:9d1e72f3927e03e0ec74740cad1a8986f9a73f35e9a6b460ab5bbd820343ebc0",
-          "download_count": 167,
+          "download_count": 176,
           "created_at": "2026-11-06T16:43:42Z",
           "updated_at": "2026-11-06T16:43:43Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.2/native-preview-win32-x64.vsix"
@@ -1335,7 +1335,7 @@
           "state": "uploaded",
           "size": 10088865,
           "digest": "sha256:d009535280c258835d2a6d8154b621fd8342a02a00a94b86c447ac6fcc67ae88",
-          "download_count": 82,
+          "download_count": 84,
           "created_at": "2026-10-20T17:38:36Z",
           "updated_at": "2026-10-20T17:38:37Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-aix-ppc64.tgz"
@@ -1371,7 +1371,7 @@
           "state": "uploaded",
           "size": 9863255,
           "digest": "sha256:6d34a93c5efc5e2ccaa77ca7e634c7b000b666858792c5d936adacb9cf64a1ff",
-          "download_count": 86,
+          "download_count": 89,
           "created_at": "2026-10-20T17:38:38Z",
           "updated_at": "2026-10-20T17:38:39Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-android-arm64.tgz"
@@ -1407,7 +1407,7 @@
           "state": "uploaded",
           "size": 9776273,
           "digest": "sha256:ec13640298a303ee474e83d9160e62e931da5cda8b6e188b2c4d342867fbd650",
-          "download_count": 90,
+          "download_count": 92,
           "created_at": "2026-10-20T17:38:34Z",
           "updated_at": "2026-10-20T17:38:35Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-darwin-arm64.tgz"
@@ -1443,7 +1443,7 @@
           "state": "uploaded",
           "size": 10586661,
           "digest": "sha256:7123fd034c5a1d019f294b34d155f9ba0fd1d39aa671af61c34e978a955ec989",
-          "download_count": 87,
+          "download_count": 89,
           "created_at": "2026-10-20T17:38:31Z",
           "updated_at": "2026-10-20T17:38:33Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-darwin-x64.tgz"
@@ -1479,7 +1479,7 @@
           "state": "uploaded",
           "size": 9338934,
           "digest": "sha256:3c6849da22e404e94b435bb497d75cc433a3f11f9336d7f912dff58f9f311e75",
-          "download_count": 80,
+          "download_count": 82,
           "created_at": "2026-10-20T17:38:40Z",
           "updated_at": "2026-10-20T17:38:41Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-freebsd-arm64.tgz"
@@ -1515,7 +1515,7 @@
           "state": "uploaded",
           "size": 10137054,
           "digest": "sha256:80e14cefc836b4471af1096326fa3b56217b2f4b1eeaa41af27ba8d8a9ab446d",
-          "download_count": 84,
+          "download_count": 86,
           "created_at": "2026-10-20T17:38:42Z",
           "updated_at": "2026-10-20T17:38:42Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-freebsd-x64.tgz"
@@ -1551,7 +1551,7 @@
           "state": "uploaded",
           "size": 9568932,
           "digest": "sha256:31bb614b04924d0801edee0311693ec07e68d1abfa21db39e048b3ee472d2d08",
-          "download_count": 85,
+          "download_count": 87,
           "created_at": "2026-10-20T17:38:27Z",
           "updated_at": "2026-10-20T17:38:28Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-arm.tgz"
@@ -1587,7 +1587,7 @@
           "state": "uploaded",
           "size": 9375190,
           "digest": "sha256:d4a8b647be7417178be3ba5f1366cd83976af9b2ab5beb8755e2f9cfc00ee540",
-          "download_count": 84,
+          "download_count": 86,
           "created_at": "2026-10-20T17:38:29Z",
           "updated_at": "2026-10-20T17:38:30Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-arm64.tgz"
@@ -1623,7 +1623,7 @@
           "state": "uploaded",
           "size": 9756437,
           "digest": "sha256:f53da06b45b944ad82807821a8240fa4f0e32d5486f9c1590a5f807e2af152f8",
-          "download_count": 79,
+          "download_count": 81,
           "created_at": "2026-10-20T17:38:43Z",
           "updated_at": "2026-10-20T17:38:44Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-loong64.tgz"
@@ -1659,7 +1659,7 @@
           "state": "uploaded",
           "size": 9054523,
           "digest": "sha256:bdc22576dfabc374c1efed995f9459b97a6d2e9247ce6439b48a9368833a44d3",
-          "download_count": 84,
+          "download_count": 86,
           "created_at": "2026-10-20T17:38:45Z",
           "updated_at": "2026-10-20T17:38:46Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-mips64el.tgz"
@@ -1695,7 +1695,7 @@
           "state": "uploaded",
           "size": 9443330,
           "digest": "sha256:88f63a7494d4b0871ef4fcba33aabd123e5d41930b842bc07e036b7f6708530e",
-          "download_count": 80,
+          "download_count": 82,
           "created_at": "2026-10-20T17:38:47Z",
           "updated_at": "2026-10-20T17:38:48Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-ppc64.tgz"
@@ -1731,7 +1731,7 @@
           "state": "uploaded",
           "size": 9651629,
           "digest": "sha256:c010326c0781e17d8bb34cb8888d8330db81706eddb3ec0f82a601126ae0fad7",
-          "download_count": 74,
+          "download_count": 76,
           "created_at": "2026-10-20T17:38:49Z",
           "updated_at": "2026-10-20T17:38:50Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-riscv64.tgz"
@@ -1767,7 +1767,7 @@
           "state": "uploaded",
           "size": 9907879,
           "digest": "sha256:61cd87f98860b60e1eaabbfbaa13113cea4aa0622645ad855f71b7f34d8804ed",
-          "download_count": 78,
+          "download_count": 80,
           "created_at": "2026-10-20T17:38:51Z",
           "updated_at": "2026-10-20T17:38:52Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-s390x.tgz"
@@ -1803,7 +1803,7 @@
           "state": "uploaded",
           "size": 10175135,
           "digest": "sha256:59128685cb55f44c9e6644ef5edb3cb321618d9547b4ee94c3038598ffd51855",
-          "download_count": 111,
+          "download_count": 113,
           "created_at": "2026-10-20T17:38:25Z",
           "updated_at": "2026-10-20T17:38:26Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-linux-x64.tgz"
@@ -1839,7 +1839,7 @@
           "state": "uploaded",
           "size": 9323339,
           "digest": "sha256:06f08585d28725ee1271a79129ee370d6d353e0b34a1ab69ac1db0a1cbe7a2ad",
-          "download_count": 80,
+          "download_count": 82,
           "created_at": "2026-10-20T17:38:53Z",
           "updated_at": "2026-10-20T17:38:54Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-netbsd-arm64.tgz"
@@ -1875,7 +1875,7 @@
           "state": "uploaded",
           "size": 10116624,
           "digest": "sha256:7d46b63ca5b606dff7813706968376e7b25d206389e317a1a2e18f71cf8502bd",
-          "download_count": 79,
+          "download_count": 80,
           "created_at": "2026-10-20T17:38:55Z",
           "updated_at": "2026-10-20T17:38:56Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-netbsd-x64.tgz"
@@ -1911,7 +1911,7 @@
           "state": "uploaded",
           "size": 9332122,
           "digest": "sha256:f2321f9b854f8259f92106fe3ab086372123c06b61a257feac9cb6f6477aed32",
-          "download_count": 78,
+          "download_count": 79,
           "created_at": "2026-10-20T17:38:57Z",
           "updated_at": "2026-10-20T17:38:58Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-openbsd-arm64.tgz"
@@ -1947,7 +1947,7 @@
           "state": "uploaded",
           "size": 10126353,
           "digest": "sha256:05b7e9cae674bbc3594051d70db37605683adef0996cdcc3cdf06f557f1c28bb",
-          "download_count": 84,
+          "download_count": 85,
           "created_at": "2026-10-20T17:38:59Z",
           "updated_at": "2026-10-20T17:39:00Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-openbsd-x64.tgz"
@@ -1983,7 +1983,7 @@
           "state": "uploaded",
           "size": 10101301,
           "digest": "sha256:9492abf02a67f6deb78400762cd3a2728e2984e4fcbdb7f003358322f1760e20",
-          "download_count": 79,
+          "download_count": 80,
           "created_at": "2026-10-20T17:39:01Z",
           "updated_at": "2026-10-20T17:39:02Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-sunos-x64.tgz"
@@ -2019,7 +2019,7 @@
           "state": "uploaded",
           "size": 9385247,
           "digest": "sha256:9fd1a4e28f9d98a5c7aa6349c17c215345a784e86f91f59c6b1d129599a25e5e",
-          "download_count": 79,
+          "download_count": 80,
           "created_at": "2026-10-20T17:38:23Z",
           "updated_at": "2026-10-20T17:38:24Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-win32-arm64.tgz"
@@ -2055,7 +2055,7 @@
           "state": "uploaded",
           "size": 10283326,
           "digest": "sha256:f918f45b0ed148768015b437aeecf1b6b9c3a3d390256d2bb37299f8b5e05884",
-          "download_count": 99,
+          "download_count": 100,
           "created_at": "2026-10-20T17:38:21Z",
           "updated_at": "2026-10-20T17:38:22Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript-win32-x64.tgz"
@@ -2091,7 +2091,7 @@
           "state": "uploaded",
           "size": 576463,
           "digest": "sha256:f7d45457143046af7ba31db100fd5e113aaddcae75f44c1bbb0741e57cab35c9",
-          "download_count": 79,
+          "download_count": 81,
           "created_at": "2026-10-20T17:39:03Z",
           "updated_at": "2026-10-20T17:39:04Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.1-beta/typescript.tgz"
@@ -2102,14 +2102,14 @@
       "body": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/\r\n\r\nDownloads are available on [npm](https://www.npmjs.com/package/typescript/v/7.1.0-beta).",
       "reactions": {
         "url": "https://api.github.com/repos/microsoft/TypeScript/releases/418684750/reactions",
-        "total_count": 145,
+        "total_count": 148,
         "+1": 38,
         "-1": 0,
         "laugh": 10,
-        "hooray": 32,
+        "hooray": 33,
         "confused": 0,
-        "heart": 21,
-        "rocket": 33,
+        "heart": 22,
+        "rocket": 34,
         "eyes": 11
       }
     },
@@ -2182,7 +2182,7 @@
           "state": "uploaded",
           "size": 9264037,
           "digest": "sha256:ec1ebcb1c5b3ee81b81ff326fb3cce3f22a90a2d108977380a7fe11faa962f54",
-          "download_count": 135,
+          "download_count": 140,
           "created_at": "2026-09-30T19:10:05Z",
           "updated_at": "2026-09-30T19:10:05Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-alpine-arm64.vsix"
@@ -2218,7 +2218,7 @@
           "state": "uploaded",
           "size": 10039789,
           "digest": "sha256:791d2ec97317751dcb16db14877a55ed473ac619c8118049f95a582a490fb65c",
-          "download_count": 130,
+          "download_count": 135,
           "created_at": "2026-09-30T19:10:06Z",
           "updated_at": "2026-09-30T19:10:07Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-alpine-x64.vsix"
@@ -2254,7 +2254,7 @@
           "state": "uploaded",
           "size": 9636053,
           "digest": "sha256:b8e260d33ad47d01396a403bc29cd1a4d45b9dfbc0f9e5c5ca9f192bb91ac6a3",
-          "download_count": 140,
+          "download_count": 145,
           "created_at": "2026-09-30T19:10:08Z",
           "updated_at": "2026-09-30T19:10:08Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-darwin-arm64.vsix"
@@ -2290,7 +2290,7 @@
           "state": "uploaded",
           "size": 10426396,
           "digest": "sha256:f17d7a40a24b9cebf6854fc14c30c65100999051ab0ef8178299617de795e36d",
-          "download_count": 133,
+          "download_count": 138,
           "created_at": "2026-09-30T19:10:09Z",
           "updated_at": "2026-09-30T19:10:10Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-darwin-x64.vsix"
@@ -2326,7 +2326,7 @@
           "state": "uploaded",
           "size": 9264037,
           "digest": "sha256:f09f90d0ad861f320682b4ea4ca3ea507866e2837aface4beec63823a5d61b09",
-          "download_count": 123,
+          "download_count": 128,
           "created_at": "2026-09-30T19:10:10Z",
           "updated_at": "2026-09-30T19:10:11Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-linux-arm64.vsix"
@@ -2362,7 +2362,7 @@
           "state": "uploaded",
           "size": 9485077,
           "digest": "sha256:7fe9f56c1825dfb4e59cb15f2f43be6e2d2118ef3acb16421d685c335960d7cf",
-          "download_count": 126,
+          "download_count": 131,
           "created_at": "2026-09-30T19:10:12Z",
           "updated_at": "2026-09-30T19:10:13Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-linux-armhf.vsix"
@@ -2398,7 +2398,7 @@
           "state": "uploaded",
           "size": 10039789,
           "digest": "sha256:d91b7c182e16c272e46c52d07b3ea8b1ef146ac5cc2a56ee0dcc00bd55586780",
-          "download_count": 130,
+          "download_count": 135,
           "created_at": "2026-09-30T19:10:13Z",
           "updated_at": "2026-09-30T19:10:14Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-linux-x64.vsix"
@@ -2434,7 +2434,7 @@
           "state": "uploaded",
           "size": 9266200,
           "digest": "sha256:11e3a1645b11dedf68cd7750576d05affc16019a0a60efa28b12f3f3a1fb2e66",
-          "download_count": 133,
+          "download_count": 138,
           "created_at": "2026-09-30T19:10:15Z",
           "updated_at": "2026-09-30T19:10:15Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-win32-arm64.vsix"
@@ -2470,7 +2470,7 @@
           "state": "uploaded",
           "size": 10144085,
           "digest": "sha256:011891e27f0bc6bf4d130539b170871cad60428ad34dc2613ee0f9f1e24a1011",
-          "download_count": 135,
+          "download_count": 140,
           "created_at": "2026-09-30T19:10:16Z",
           "updated_at": "2026-09-30T19:10:17Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/vscode-typescript/v1.0.1/native-preview-win32-x64.vsix"
@@ -2561,7 +2561,7 @@
           "state": "uploaded",
           "size": 9671145,
           "digest": "sha256:b6e558bbdc9206b7b99f6f4f4ce4fa4f6157640ab580cc7d563703767d43d8cc",
-          "download_count": 678,
+          "download_count": 717,
           "created_at": "2026-08-20T18:06:16Z",
           "updated_at": "2026-08-20T18:06:18Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-aix-ppc64.tgz"
@@ -2597,7 +2597,7 @@
           "state": "uploaded",
           "size": 9270373,
           "digest": "sha256:902e2fe1cf0799198ef902c6b8c310a450fef629a6baba41d45641ef75c04ebd",
-          "download_count": 3123,
+          "download_count": 3451,
           "created_at": "2026-08-20T18:06:18Z",
           "updated_at": "2026-08-20T18:06:19Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-darwin-arm64.tgz"
@@ -2633,7 +2633,7 @@
           "state": "uploaded",
           "size": 10057523,
           "digest": "sha256:eba158cb54050f723d5ff781438f33de5640054440bb4f2bd170cfe9bc2eb551",
-          "download_count": 2403,
+          "download_count": 2624,
           "created_at": "2026-08-20T18:06:19Z",
           "updated_at": "2026-08-20T18:06:21Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-darwin-x64.tgz"
@@ -2669,7 +2669,7 @@
           "state": "uploaded",
           "size": 8865805,
           "digest": "sha256:42d23a91be92d7e761cc808b10c34430f1f5f6cb6dc9c594e832fdf7d65d4c5b",
-          "download_count": 363,
+          "download_count": 369,
           "created_at": "2026-08-20T18:06:21Z",
           "updated_at": "2026-08-20T18:06:22Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-freebsd-arm64.tgz"
@@ -2705,7 +2705,7 @@
           "state": "uploaded",
           "size": 9636659,
           "digest": "sha256:d982b0db967346becc4ccbc8cdac69e0335995c419bf129616e18a87832edb8c",
-          "download_count": 361,
+          "download_count": 370,
           "created_at": "2026-08-20T18:06:22Z",
           "updated_at": "2026-08-20T18:06:24Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-freebsd-x64.tgz"
@@ -2741,7 +2741,7 @@
           "state": "uploaded",
           "size": 9123633,
           "digest": "sha256:33a15a7badb207a38957373c410b970319baac8960109232ab64502497caea06",
-          "download_count": 361,
+          "download_count": 368,
           "created_at": "2026-08-20T18:06:24Z",
           "updated_at": "2026-08-20T18:06:25Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-arm.tgz"
@@ -2777,7 +2777,7 @@
           "state": "uploaded",
           "size": 8900516,
           "digest": "sha256:c83d931ac9dd7549cde6e71246aa9d6a9812843023df3e277fe3b5dcf41dd0ea",
-          "download_count": 6080,
+          "download_count": 6617,
           "created_at": "2026-08-20T18:06:25Z",
           "updated_at": "2026-08-20T18:06:27Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-arm64.tgz"
@@ -2813,7 +2813,7 @@
           "state": "uploaded",
           "size": 9258075,
           "digest": "sha256:4d0a2d19f0563df4d12b1e4197a5aefc9827b2977aa48282e7647926085d3c1f",
-          "download_count": 614,
+          "download_count": 650,
           "created_at": "2026-08-20T18:06:27Z",
           "updated_at": "2026-08-20T18:06:28Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-loong64.tgz"
@@ -2849,7 +2849,7 @@
           "state": "uploaded",
           "size": 8613623,
           "digest": "sha256:6743a786c65e33b5b17d34bd9f2a66446dce95dc028cf21b6e6a975e7f576352",
-          "download_count": 358,
+          "download_count": 364,
           "created_at": "2026-08-20T18:06:28Z",
           "updated_at": "2026-08-20T18:06:29Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-mips64el.tgz"
@@ -2885,7 +2885,7 @@
           "state": "uploaded",
           "size": 8984686,
           "digest": "sha256:8c30ad95ff40cff8bba2ab294abde3bfee6fa12b2b649f80ec90ef3188842db1",
-          "download_count": 363,
+          "download_count": 370,
           "created_at": "2026-08-20T18:06:29Z",
           "updated_at": "2026-08-20T18:06:31Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-ppc64.tgz"
@@ -2921,7 +2921,7 @@
           "state": "uploaded",
           "size": 9119178,
           "digest": "sha256:b5afba89cef6c1c9e6142893018fdbd04183abe1e281a710fe31bb9578d2dc72",
-          "download_count": 243,
+          "download_count": 249,
           "created_at": "2026-08-20T18:06:31Z",
           "updated_at": "2026-08-20T18:06:32Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-riscv64.tgz"
@@ -2957,7 +2957,7 @@
           "state": "uploaded",
           "size": 9418111,
           "digest": "sha256:badc50ce68cd84c462fcbddfe0c8a7acf9b16a334397cc73e889f6e783f1903d",
-          "download_count": 237,
+          "download_count": 244,
           "created_at": "2026-08-20T18:06:32Z",
           "updated_at": "2026-08-20T18:06:34Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-s390x.tgz"
@@ -2993,7 +2993,7 @@
           "state": "uploaded",
           "size": 9669334,
           "digest": "sha256:7ecad6f67377e831856367ab062ef394f21506a611405bf8ac0ff039348637d3",
-          "download_count": 26974,
+          "download_count": 33174,
           "created_at": "2026-08-20T18:06:34Z",
           "updated_at": "2026-08-20T18:06:35Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-linux-x64.tgz"
@@ -3029,7 +3029,7 @@
           "state": "uploaded",
           "size": 8847820,
           "digest": "sha256:afc662ba78fe126f96209b39d6c64c08088ff12b6df363c4bae04a6b79a26000",
-          "download_count": 242,
+          "download_count": 250,
           "created_at": "2026-08-20T18:06:35Z",
           "updated_at": "2026-08-20T18:06:37Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-netbsd-arm64.tgz"
@@ -3065,7 +3065,7 @@
           "state": "uploaded",
           "size": 9615512,
           "digest": "sha256:9eb8b25b298b61912cb821e598d883742fa24778267fa88dc94b86acfe3edfe7",
-          "download_count": 232,
+          "download_count": 240,
           "created_at": "2026-08-20T18:06:37Z",
           "updated_at": "2026-08-20T18:06:38Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-netbsd-x64.tgz"
@@ -3101,7 +3101,7 @@
           "state": "uploaded",
           "size": 8857975,
           "digest": "sha256:c8729f2a2ea9a0f0efb0c36ea7b638ebdaad0eaf31943406a488ab3083e13b5a",
-          "download_count": 235,
+          "download_count": 241,
           "created_at": "2026-08-20T18:06:38Z",
           "updated_at": "2026-08-20T18:06:39Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-openbsd-arm64.tgz"
@@ -3137,7 +3137,7 @@
           "state": "uploaded",
           "size": 9624925,
           "digest": "sha256:90aeadb743517361f902c6e7ef1e57113175aaf483fb5f2abc1701c8246c66a4",
-          "download_count": 240,
+          "download_count": 248,
           "created_at": "2026-08-20T18:06:39Z",
           "updated_at": "2026-08-20T18:06:41Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-openbsd-x64.tgz"
@@ -3173,7 +3173,7 @@
           "state": "uploaded",
           "size": 9600388,
           "digest": "sha256:a625970be8f04944de633929eb0777c2c60c6c242590b79fc37750cf4a577e85",
-          "download_count": 251,
+          "download_count": 260,
           "created_at": "2026-08-20T18:06:41Z",
           "updated_at": "2026-08-20T18:06:42Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-sunos-x64.tgz"
@@ -3209,7 +3209,7 @@
           "state": "uploaded",
           "size": 8900840,
           "digest": "sha256:0a73534e6ee50cdbb2a29ac48657ca0ad13cf0f424cf63808e4df7baeb87b8be",
-          "download_count": 311,
+          "download_count": 335,
           "created_at": "2026-08-20T18:06:42Z",
           "updated_at": "2026-08-20T18:06:44Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-win32-arm64.tgz"
@@ -3245,7 +3245,7 @@
           "state": "uploaded",
           "size": 9776626,
           "digest": "sha256:61fc4e141d2bc687db580e71bbfa63b9c209f0310645d82ca1b457eb3a24fd19",
-          "download_count": 2719,
+          "download_count": 2965,
           "created_at": "2026-08-20T18:06:44Z",
           "updated_at": "2026-08-20T18:06:45Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript-win32-x64.tgz"
@@ -3281,7 +3281,7 @@
           "state": "uploaded",
           "size": 365612,
           "digest": "sha256:da2513f4b95176d6dde8b51aab7afe8a927656c9d277369793f77f7e59371c08",
-          "download_count": 674,
+          "download_count": 724,
           "created_at": "2026-08-20T18:06:15Z",
           "updated_at": "2026-08-20T18:06:16Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v7.0.2/typescript.tgz"
@@ -3372,7 +3372,7 @@
           "state": "uploaded",
           "size": 4515854,
           "digest": "sha256:33cd0ee1beaa8c9e9d15a9da836c62ddea4c34a42d7c2d349dbc80d94165d22a",
-          "download_count": 3589,
+          "download_count": 3801,
           "created_at": "2026-04-16T23:43:08Z",
           "updated_at": "2026-04-16T23:43:09Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v6.0.3/typescript-6.0.3.tgz"
@@ -3463,7 +3463,7 @@
           "state": "uploaded",
           "size": 4515770,
           "digest": "sha256:0ae5c188a2f5db22df72fe5e74dcbc122afb52031a86dbac33e78a86db39c65e",
-          "download_count": 802,
+          "download_count": 818,
           "created_at": "2026-03-23T16:19:12Z",
           "updated_at": "2026-03-23T16:19:12Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v6.0.2/typescript-6.0.2.tgz"
@@ -3554,7 +3554,7 @@
           "state": "uploaded",
           "size": 4515754,
           "digest": "sha256:e2eb607c5ebb45dfce2879c4b43be02267cf3d561faf02e3601a13a0e94ea9b9",
-          "download_count": 63,
+          "download_count": 66,
           "created_at": "2026-03-06T17:40:27Z",
           "updated_at": "2026-03-06T17:40:28Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v6.0-rc/typescript-6.0.1-rc.tgz"
@@ -3645,7 +3645,7 @@
           "state": "uploaded",
           "size": 4502688,
           "digest": "sha256:ee496514d0fd52243efad620e6d2162d26811549a641bc124ea975322a85ea15",
-          "download_count": 109,
+          "download_count": 111,
           "created_at": "2026-02-11T18:33:17Z",
           "updated_at": "2026-02-11T18:33:17Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v6.0-beta/typescript-6.0.0-beta.tgz"
@@ -3736,7 +3736,7 @@
           "state": "uploaded",
           "size": 4377468,
           "digest": "sha256:10e108c9cf7d5f2879053dff18515fb405abf2ccef63eaaf017d9c571687a1d3",
-          "download_count": 10162,
+          "download_count": 11883,
           "created_at": "2025-10-01T19:04:48Z",
           "updated_at": "2025-10-01T19:04:50Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.9.3/typescript-5.9.3.tgz"
@@ -3827,7 +3827,7 @@
           "state": "uploaded",
           "size": 4376902,
           "digest": "sha256:67a3bc82e822b8f45f653a80fc3a9730d23214d36c83ba85dd7f5abebee82062",
-          "download_count": 393,
+          "download_count": 435,
           "created_at": "2025-10-01T20:37:09Z",
           "updated_at": "2025-10-01T20:37:11Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.9.2/typescript-5.9.2.tgz"
@@ -3918,7 +3918,7 @@
           "state": "uploaded",
           "size": 4376921,
           "digest": "sha256:6eb3e2e99eeacb166f7356d29c79e4b9699e7c40ae8aec4f73437ba4a5c41aa9",
-          "download_count": 32,
+          "download_count": 34,
           "created_at": "2025-10-01T20:37:25Z",
           "updated_at": "2025-10-01T20:37:26Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.9-rc/typescript-5.9.1-rc.tgz"
@@ -4009,7 +4009,7 @@
           "state": "uploaded",
           "size": 4284653,
           "digest": "sha256:0dd54245bf31ce743def8e36e0f68dbaf82631170d1a94f6a18c883e8ada4216",
-          "download_count": 28,
+          "download_count": 29,
           "created_at": "2025-10-01T20:32:44Z",
           "updated_at": "2025-10-01T20:32:45Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.9-beta/typescript-5.9.0-beta.tgz"
@@ -4100,7 +4100,7 @@
           "state": "uploaded",
           "size": 4377468,
           "digest": "sha256:10e108c9cf7d5f2879053dff18515fb405abf2ccef63eaaf017d9c571687a1d3",
-          "download_count": 68,
+          "download_count": 71,
           "created_at": "2025-10-01T20:29:08Z",
           "updated_at": "2025-10-01T20:29:09Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.8.3/typescript-5.9.3.tgz"
@@ -4191,7 +4191,7 @@
           "state": "uploaded",
           "size": 4250087,
           "digest": null,
-          "download_count": 1460,
+          "download_count": 1465,
           "created_at": "2025-02-28T16:55:53Z",
           "updated_at": "2025-02-28T16:55:54Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.8.2/typescript-5.8.2.tgz"
@@ -4282,7 +4282,7 @@
           "state": "uploaded",
           "size": 4250112,
           "digest": null,
-          "download_count": 46,
+          "download_count": 48,
           "created_at": "2025-02-13T22:00:33Z",
           "updated_at": "2025-02-13T22:00:33Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.8-rc/typescript-5.8.1-rc.tgz"
@@ -4373,7 +4373,7 @@
           "state": "uploaded",
           "size": 4253448,
           "digest": null,
-          "download_count": 180,
+          "download_count": 181,
           "created_at": "2025-01-29T18:40:45Z",
           "updated_at": "2025-01-29T18:40:46Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.8-beta/typescript-5.8.0-beta.tgz"
@@ -4464,7 +4464,7 @@
           "state": "uploaded",
           "size": 4232501,
           "digest": null,
-          "download_count": 1801,
+          "download_count": 1805,
           "created_at": "2025-01-08T19:11:07Z",
           "updated_at": "2025-01-08T19:11:07Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.7.3/typescript-5.7.3.tgz"
@@ -4555,7 +4555,7 @@
           "state": "uploaded",
           "size": 4231797,
           "digest": null,
-          "download_count": 18244,
+          "download_count": 18714,
           "created_at": "2024-11-22T17:20:02Z",
           "updated_at": "2024-11-22T17:20:03Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.7.2/typescript-5.7.2.tgz"
@@ -4646,7 +4646,7 @@
           "state": "uploaded",
           "size": 4232041,
           "digest": null,
-          "download_count": 130,
+          "download_count": 132,
           "created_at": "2024-11-08T18:53:57Z",
           "updated_at": "2024-11-08T18:53:58Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.7-rc/typescript-5.7.1-rc.tgz"
@@ -4737,7 +4737,7 @@
           "state": "uploaded",
           "size": 4174590,
           "digest": null,
-          "download_count": 2138,
+          "download_count": 2162,
           "created_at": "2024-10-08T22:04:50Z",
           "updated_at": "2024-10-08T22:04:50Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.6.3/typescript-5.6.3.tgz"
@@ -4828,7 +4828,7 @@
           "state": "uploaded",
           "size": 4220401,
           "digest": null,
-          "download_count": 45,
+          "download_count": 47,
           "created_at": "2024-10-09T18:50:15Z",
           "updated_at": "2024-10-09T18:50:16Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.7-beta/typescript-5.7.0-beta.tgz"
@@ -4919,7 +4919,7 @@
           "state": "uploaded",
           "size": 4174769,
           "digest": null,
-          "download_count": 942,
+          "download_count": 965,
           "created_at": "2024-09-09T16:20:13Z",
           "updated_at": "2024-09-09T16:20:14Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.6.2/typescript-5.6.2.tgz"
@@ -5010,7 +5010,7 @@
           "state": "uploaded",
           "size": 4170900,
           "digest": null,
-          "download_count": 59,
+          "download_count": 62,
           "created_at": "2024-08-23T16:12:24Z",
           "updated_at": "2024-08-23T16:12:24Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.6-rc/typescript-5.6.1-rc.tgz"
@@ -5101,7 +5101,7 @@
           "state": "uploaded",
           "size": 4054640,
           "digest": null,
-          "download_count": 58,
+          "download_count": 61,
           "created_at": "2024-07-26T14:04:26Z",
           "updated_at": "2024-07-26T14:04:26Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.6-beta/typescript-5.6.0-beta.tgz"
@@ -5192,7 +5192,7 @@
           "state": "uploaded",
           "size": 4043150,
           "digest": null,
-          "download_count": 1665,
+          "download_count": 1680,
           "created_at": "2024-07-22T23:06:39Z",
           "updated_at": "2024-07-22T23:06:40Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.5.4/typescript-5.5.4.tgz"
@@ -5283,7 +5283,7 @@
           "state": "uploaded",
           "size": 4041052,
           "digest": null,
-          "download_count": 1234,
+          "download_count": 1236,
           "created_at": "2024-07-01T18:46:13Z",
           "updated_at": "2024-07-01T18:46:14Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.5.3/typescript-5.5.3.tgz"
@@ -5374,7 +5374,7 @@
           "state": "uploaded",
           "size": 4040998,
           "digest": null,
-          "download_count": 425,
+          "download_count": 448,
           "created_at": "2024-06-20T17:40:39Z",
           "updated_at": "2024-06-20T17:40:40Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.5.2/typescript-5.5.2.tgz"
@@ -5465,7 +5465,7 @@
           "state": "uploaded",
           "size": 4043645,
           "digest": null,
-          "download_count": 39,
+          "download_count": 42,
           "created_at": "2024-06-06T16:51:05Z",
           "updated_at": "2024-06-06T16:51:06Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.5-rc/typescript-5.5.1-rc.tgz"
@@ -5556,7 +5556,7 @@
           "state": "uploaded",
           "size": 4012903,
           "digest": null,
-          "download_count": 59,
+          "download_count": 61,
           "created_at": "2024-04-25T19:06:47Z",
           "updated_at": "2024-04-25T19:06:48Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.5-beta/typescript-5.5.0-beta.tgz"
@@ -5647,7 +5647,7 @@
           "state": "uploaded",
           "size": 5825770,
           "digest": null,
-          "download_count": 2208,
+          "download_count": 2218,
           "created_at": "2024-04-10T14:28:49Z",
           "updated_at": "2024-04-10T14:28:50Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.4.5/typescript-5.4.5.tgz"
@@ -5738,7 +5738,7 @@
           "state": "uploaded",
           "size": 5825725,
           "digest": null,
-          "download_count": 312,
+          "download_count": 314,
           "created_at": "2024-04-04T18:03:56Z",
           "updated_at": "2024-04-04T18:03:57Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.4.4/typescript-5.4.4.tgz"
@@ -5829,7 +5829,7 @@
           "state": "uploaded",
           "size": 5824407,
           "digest": null,
-          "download_count": 470,
+          "download_count": 473,
           "created_at": "2024-03-20T19:34:30Z",
           "updated_at": "2024-03-20T19:34:31Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.4.3/typescript-5.4.3.tgz"
@@ -5920,7 +5920,7 @@
           "state": "uploaded",
           "size": 5824544,
           "digest": null,
-          "download_count": 667,
+          "download_count": 670,
           "created_at": "2024-03-06T18:16:04Z",
           "updated_at": "2024-03-06T18:16:05Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.4.2/typescript-5.4.2.tgz"
@@ -6011,7 +6011,7 @@
           "state": "uploaded",
           "size": 5824549,
           "digest": null,
-          "download_count": 67,
+          "download_count": 70,
           "created_at": "2024-02-22T18:29:00Z",
           "updated_at": "2024-02-22T18:29:01Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.4-rc/typescript-5.4.1-rc.tgz"
@@ -6102,7 +6102,7 @@
           "state": "uploaded",
           "size": 5822376,
           "digest": null,
-          "download_count": 51,
+          "download_count": 52,
           "created_at": "2024-01-29T17:33:49Z",
           "updated_at": "2024-01-29T17:33:50Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.4-beta/typescript-5.4.0-beta.tgz"
@@ -6193,7 +6193,7 @@
           "state": "uploaded",
           "size": 5761919,
           "digest": null,
-          "download_count": 1928,
+          "download_count": 1932,
           "created_at": "2023-12-06T19:08:26Z",
           "updated_at": "2023-12-06T19:08:27Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.3.3/typescript-5.3.3.tgz"
@@ -6284,7 +6284,7 @@
           "state": "uploaded",
           "size": 5761922,
           "digest": null,
-          "download_count": 551,
+          "download_count": 553,
           "created_at": "2023-11-20T17:37:00Z",
           "updated_at": "2023-11-20T17:37:01Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.3.2/typescript-5.3.2.tgz"
@@ -6375,7 +6375,7 @@
           "state": "uploaded",
           "size": 5762772,
           "digest": null,
-          "download_count": 61,
+          "download_count": 64,
           "created_at": "2023-11-03T17:38:31Z",
           "updated_at": "2023-11-03T17:38:32Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.3-rc/typescript-5.3.1-rc.tgz"
@@ -6466,7 +6466,7 @@
           "state": "uploaded",
           "size": 5750864,
           "digest": null,
-          "download_count": 80,
+          "download_count": 81,
           "created_at": "2023-10-03T17:01:11Z",
           "updated_at": "2023-10-03T17:01:12Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.3-beta/typescript-5.3.0-beta.tgz"
@@ -6557,7 +6557,7 @@
           "state": "uploaded",
           "size": 7230699,
           "digest": null,
-          "download_count": 2515,
+          "download_count": 2525,
           "created_at": "2023-08-24T16:38:55Z",
           "updated_at": "2023-08-24T16:38:56Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.2.2/typescript-5.2.2.tgz"
@@ -6648,7 +6648,7 @@
           "state": "uploaded",
           "size": 7230641,
           "digest": null,
-          "download_count": 70,
+          "download_count": 72,
           "created_at": "2023-08-09T18:03:13Z",
           "updated_at": "2023-08-09T18:03:14Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.2-rc/typescript-5.2.1-rc.tgz"
@@ -6739,7 +6739,7 @@
           "state": "uploaded",
           "size": 7147748,
           "digest": null,
-          "download_count": 1481,
+          "download_count": 1484,
           "created_at": "2023-06-28T23:09:24Z",
           "updated_at": "2023-06-28T23:09:25Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.1.6/typescript-5.1.6.tgz"
@@ -6830,7 +6830,7 @@
           "state": "uploaded",
           "size": 7147776,
           "digest": null,
-          "download_count": 210,
+          "download_count": 212,
           "created_at": "2023-06-27T22:54:08Z",
           "updated_at": "2023-06-27T22:54:09Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.1.5/typescript-5.1.5.tgz"
@@ -6921,7 +6921,7 @@
           "state": "uploaded",
           "size": 7216170,
           "digest": null,
-          "download_count": 67,
+          "download_count": 68,
           "created_at": "2023-06-30T15:50:41Z",
           "updated_at": "2023-06-30T15:50:41Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.2-beta/typescript-5.2.0-beta.tgz"
@@ -7012,7 +7012,7 @@
           "state": "uploaded",
           "size": 7147721,
           "digest": null,
-          "download_count": 234,
+          "download_count": 236,
           "created_at": "2023-06-01T17:30:33Z",
           "updated_at": "2023-06-01T17:30:34Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.1.3/typescript-5.1.3.tgz"
@@ -7103,7 +7103,7 @@
           "state": "uploaded",
           "size": 7146408,
           "digest": null,
-          "download_count": 72,
+          "download_count": 74,
           "created_at": "2023-05-18T20:55:16Z",
           "updated_at": "2023-05-18T20:55:17Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.1-rc/typescript-5.1.1-rc.tgz"
@@ -7194,7 +7194,7 @@
           "state": "uploaded",
           "size": 7119813,
           "digest": null,
-          "download_count": 85,
+          "download_count": 86,
           "created_at": "2023-04-18T22:16:50Z",
           "updated_at": "2023-04-18T22:16:51Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.1-beta/typescript-5.1.0-beta.tgz"
@@ -7285,7 +7285,7 @@
           "state": "uploaded",
           "size": 7051452,
           "digest": null,
-          "download_count": 371,
+          "download_count": 376,
           "created_at": "2023-04-07T17:52:56Z",
           "updated_at": "2023-04-07T17:52:57Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.0.4/typescript-5.0.4.tgz"
@@ -7376,7 +7376,7 @@
           "state": "uploaded",
           "size": 7051270,
           "digest": null,
-          "download_count": 359,
+          "download_count": 361,
           "created_at": "2023-03-30T20:52:38Z",
           "updated_at": "2023-03-30T20:52:39Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.0.3/typescript-5.0.3.tgz"
@@ -7467,7 +7467,7 @@
           "state": "uploaded",
           "size": 7050986,
           "digest": null,
-          "download_count": 206,
+          "download_count": 208,
           "created_at": "2023-03-16T16:42:05Z",
           "updated_at": "2023-03-16T16:42:06Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v5.0.2/typescript-5.0.2.tgz"
@@ -7649,7 +7649,7 @@
           "state": "uploaded",
           "size": 11620433,
           "digest": null,
-          "download_count": 712,
+          "download_count": 716,
           "created_at": "2023-01-30T21:06:14Z",
           "updated_at": "2023-01-30T21:06:15Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.9.5/typescript-4.9.5.tgz"
@@ -7831,7 +7831,7 @@
           "state": "uploaded",
           "size": 11619457,
           "digest": null,
-          "download_count": 268,
+          "download_count": 270,
           "created_at": "2022-12-07T23:54:10Z",
           "updated_at": "2022-12-07T23:54:11Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.9.4/typescript-4.9.4.tgz"
@@ -8093,7 +8093,7 @@
           "state": "uploaded",
           "size": 11944158,
           "digest": null,
-          "download_count": 377,
+          "download_count": 378,
           "created_at": "2022-09-27T19:59:14Z",
           "updated_at": "2022-09-27T19:59:15Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.8.4/typescript-4.8.4.tgz"
@@ -8263,7 +8263,7 @@
           "state": "uploaded",
           "size": 11942311,
           "digest": null,
-          "download_count": 106,
+          "download_count": 107,
           "created_at": "2022-09-08T17:15:22Z",
           "updated_at": "2022-09-08T17:15:23Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.8.3/typescript-4.8.3.tgz"
@@ -8627,7 +8627,7 @@
           "state": "uploaded",
           "size": 11695542,
           "digest": null,
-          "download_count": 466,
+          "download_count": 468,
           "created_at": "2022-06-17T18:22:12Z",
           "updated_at": "2022-06-17T18:22:13Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.7.4/typescript-4.7.4.tgz"
@@ -8718,7 +8718,7 @@
           "state": "uploaded",
           "size": 11694486,
           "digest": null,
-          "download_count": 98,
+          "download_count": 101,
           "created_at": "2022-06-03T19:16:01Z",
           "updated_at": "2022-06-03T19:16:01Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.7.3/typescript-4.7.3.tgz"
@@ -8809,7 +8809,7 @@
           "state": "uploaded",
           "size": 11686704,
           "digest": null,
-          "download_count": 115,
+          "download_count": 118,
           "created_at": "2022-05-24T18:38:48Z",
           "updated_at": "2022-05-24T18:38:49Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.7.2/typescript-4.7.2.tgz"
@@ -9173,7 +9173,7 @@
           "state": "uploaded",
           "size": 11365335,
           "digest": null,
-          "download_count": 383,
+          "download_count": 384,
           "created_at": "2022-03-24T22:31:26Z",
           "updated_at": "2022-03-24T22:31:27Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.6.3/typescript-4.6.3.tgz"
@@ -9264,7 +9264,7 @@
           "state": "uploaded",
           "size": 11410610,
           "digest": null,
-          "download_count": 262,
+          "download_count": 263,
           "created_at": "2022-02-28T23:51:39Z",
           "updated_at": "2022-02-28T23:51:40Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.6.2/typescript-4.6.2.tgz"
@@ -9537,7 +9537,7 @@
           "state": "uploaded",
           "size": 11280693,
           "digest": null,
-          "download_count": 226,
+          "download_count": 230,
           "created_at": "2022-01-20T18:28:25Z",
           "updated_at": "2022-01-20T18:28:26Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.5.5/typescript-4.5.5.tgz"
@@ -9719,7 +9719,7 @@
           "state": "uploaded",
           "size": 11278969,
           "digest": null,
-          "download_count": 63,
+          "download_count": 64,
           "created_at": "2021-12-09T21:46:08Z",
           "updated_at": "2021-12-09T21:46:09Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.5.3/typescript-4.5.3.tgz"
@@ -9810,7 +9810,7 @@
           "state": "uploaded",
           "size": 11276852,
           "digest": null,
-          "download_count": 157,
+          "download_count": 158,
           "created_at": "2021-11-17T18:35:35Z",
           "updated_at": "2021-11-17T18:35:36Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.5.2/typescript-4.5.2.tgz"
@@ -9992,7 +9992,7 @@
           "state": "uploaded",
           "size": 11042081,
           "digest": null,
-          "download_count": 215,
+          "download_count": 216,
           "created_at": "2021-10-12T19:16:43Z",
           "updated_at": "2021-10-12T19:16:44Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.4.4/typescript-4.4.4.tgz"
@@ -10174,7 +10174,7 @@
           "state": "uploaded",
           "size": 11042041,
           "digest": null,
-          "download_count": 167,
+          "download_count": 168,
           "created_at": "2021-09-10T21:13:59Z",
           "updated_at": "2021-09-10T21:14:04Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.4.3/typescript-4.4.3.tgz"
@@ -10265,7 +10265,7 @@
           "state": "uploaded",
           "size": 11041802,
           "digest": null,
-          "download_count": 133,
+          "download_count": 135,
           "created_at": "2021-08-26T21:05:32Z",
           "updated_at": "2021-08-26T21:05:33Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.4.2/typescript-4.4.2.tgz"
@@ -10447,7 +10447,7 @@
           "state": "uploaded",
           "size": 10627908,
           "digest": null,
-          "download_count": 296,
+          "download_count": 298,
           "created_at": "2021-06-30T23:42:58Z",
           "updated_at": "2021-06-30T23:42:59Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.3.5/typescript-4.3.5.tgz"
@@ -10629,7 +10629,7 @@
           "state": "uploaded",
           "size": 10627952,
           "digest": null,
-          "download_count": 118,
+          "download_count": 119,
           "created_at": "2021-06-17T18:19:09Z",
           "updated_at": "2021-06-17T18:19:10Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.3.4/typescript-4.3.4.tgz"
@@ -11084,7 +11084,7 @@
           "state": "uploaded",
           "size": 10624314,
           "digest": null,
-          "download_count": 97,
+          "download_count": 98,
           "created_at": "2021-05-26T17:26:38Z",
           "updated_at": "2021-05-26T17:26:39Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.3.2/typescript-4.3.2.tgz"
@@ -12171,7 +12171,7 @@
           "state": "uploaded",
           "size": 9580067,
           "digest": null,
-          "download_count": 45,
+          "download_count": 46,
           "created_at": "2021-02-09T18:47:08Z",
           "updated_at": "2021-02-09T18:47:09Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v3.9.8/typescript-3.9.8.tgz"
@@ -12329,7 +12329,7 @@
           "state": "uploaded",
           "size": 7428308,
           "digest": null,
-          "download_count": 50,
+          "download_count": 51,
           "created_at": "2021-02-09T18:41:33Z",
           "updated_at": "2021-02-09T18:41:34Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v3.1.7/typescript-3.1.7.tgz"
@@ -12408,7 +12408,7 @@
           "state": "uploaded",
           "size": 10185783,
           "digest": null,
-          "download_count": 46,
+          "download_count": 48,
           "created_at": "2021-02-09T18:49:05Z",
           "updated_at": "2021-02-09T18:49:07Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.1.4/typescript-4.1.4.tgz"
@@ -12499,7 +12499,7 @@
           "state": "uploaded",
           "size": 10185695,
           "digest": null,
-          "download_count": 171,
+          "download_count": 172,
           "created_at": "2020-12-11T21:26:38Z",
           "updated_at": "2020-12-11T21:26:38Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.1.3/typescript-4.1.3.tgz"
@@ -13368,7 +13368,7 @@
           "state": "uploaded",
           "size": 9890941,
           "digest": null,
-          "download_count": 52,
+          "download_count": 53,
           "created_at": "2020-06-26T16:40:00Z",
           "updated_at": "2020-06-26T16:40:01Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v4.0-beta/typescript-4.0.0-beta.tgz"
@@ -13447,7 +13447,7 @@
           "state": "uploaded",
           "size": 9576986,
           "digest": null,
-          "download_count": 190,
+          "download_count": 191,
           "created_at": "2020-06-04T18:00:05Z",
           "updated_at": "2020-06-04T18:00:05Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v3.9.5/typescript-3.9.5.tgz"
@@ -14158,7 +14158,7 @@
           "state": "uploaded",
           "size": 8902755,
           "digest": null,
-          "download_count": 196,
+          "download_count": 198,
           "created_at": "2020-01-16T21:09:41Z",
           "updated_at": "2020-01-16T21:09:42Z",
           "browser_download_url": "https://github.com/microsoft/TypeScript/releases/download/v3.7.5/typescript-3.7.5.tgz"
