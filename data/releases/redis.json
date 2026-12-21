@@ -1,7 +1,7 @@
 {
   "software": "Redis",
   "repository": "redis/redis",
-  "fetched_at": "2026-12-14T19:44:48Z",
+  "fetched_at": "2026-12-21T10:57:19Z",
   "release_count": 178,
   "releases": [
     {
@@ -73,7 +73,7 @@
           "state": "uploaded",
           "size": 24320933,
           "digest": "sha256:29541480b7c953f555e18f0405fa3444a4df60e0140fcbfb7064d151b528d29a",
-          "download_count": 692,
+          "download_count": 1852,
           "created_at": "2026-12-08T07:25:33Z",
           "updated_at": "2026-12-08T07:25:34Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.12.2/redis-full-8.12.2.tar.gz"
@@ -164,7 +164,7 @@
           "state": "uploaded",
           "size": 21656861,
           "digest": "sha256:4ffc64a954d3be793535cac41706bd2d081ebc06a4dc565772fd638f47a3390d",
-          "download_count": 152,
+          "download_count": 819,
           "created_at": "2026-12-08T07:24:21Z",
           "updated_at": "2026-12-08T07:24:22Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10.5/redis-full.tar.gz"
@@ -423,7 +423,7 @@
           "state": "uploaded",
           "size": 24311656,
           "digest": "sha256:452c260bfc94fad3cc7e1fc03205056b7baa3a62b5cc188a12c773475c9f475f",
-          "download_count": 428,
+          "download_count": 951,
           "created_at": "2026-12-04T15:56:16Z",
           "updated_at": "2026-12-04T15:56:17Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.12.1/redis-full-8.12.1.tar.gz"
@@ -514,7 +514,7 @@
           "state": "uploaded",
           "size": 21656015,
           "digest": "sha256:76288ff395ba8fb76496115ba2f795e8ab552c7c2af4134f63e4c4669b9abb40",
-          "download_count": 147,
+          "download_count": 656,
           "created_at": "2026-12-04T15:54:45Z",
           "updated_at": "2026-12-04T15:54:46Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10.4/redis-full.tar.gz"
@@ -761,7 +761,7 @@
           "state": "uploaded",
           "size": 24314056,
           "digest": "sha256:e9d9fb3a6e62960f064f5281fcb42e99692d2c420701d151fbe4327ff57e30bd",
-          "download_count": 1464,
+          "download_count": 1531,
           "created_at": "2026-11-22T12:51:55Z",
           "updated_at": "2026-11-22T12:51:56Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.12.0/redis-full-8.12.0.tar.gz"
@@ -852,7 +852,7 @@
           "state": "uploaded",
           "size": 24251114,
           "digest": "sha256:911ce0b13b2509c36f5d1c70c6aee74f3f0a21b4f03de3d25188b27e99f9ef9c",
-          "download_count": 171,
+          "download_count": 177,
           "created_at": "2026-11-12T09:32:09Z",
           "updated_at": "2026-11-12T09:32:10Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.12-rc3/redis-full-8.12-rc3.tar.gz"
@@ -943,7 +943,7 @@
           "state": "uploaded",
           "size": 24186562,
           "digest": "sha256:a6f861440905925b793035712ec1ed6de1ef16bc9725220ae94a694fcd28474f",
-          "download_count": 316,
+          "download_count": 318,
           "created_at": "2026-11-01T15:08:27Z",
           "updated_at": "2026-11-01T15:08:28Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.12-rc2/redis-full-8.12-rc2.tar.gz"
@@ -1034,7 +1034,7 @@
           "state": "uploaded",
           "size": 23600526,
           "digest": "sha256:9b44e99d332b3a894d58569bc18045abe8c1ec43cfb6da2f8a26cc136c61d5e6",
-          "download_count": 99,
+          "download_count": 101,
           "created_at": "2026-10-29T12:49:41Z",
           "updated_at": "2026-10-29T12:49:42Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.12-rc1/redis-full-8.12-rc1.tar.gz"
@@ -1045,11 +1045,11 @@
       "body": "This is the first Release Candidate of Redis 8.12 in Redis Open Source.\r\n\r\nRelease Candidates are feature-complete pre-releases. Pre-releases are not suitable for production use.\r\n\r\n### Headlines:\r\n\r\nRedis 8.12 introduces new features and performance improvements.\r\n\r\n### Operating systems we test Redis 8.12 on\r\n\r\n- Ubuntu 22.04 (Jammy Jellyfish), 24.04 (Noble Numbat), 26.04 (Resolute Raccoon)\r\n- Rocky Linux 8.10, 9.7, 10.1\r\n- AlmaLinux 8.10, 9.7, 10.1\r\n- Debian 12.13 (Bookworm), Debian 13.4 (Trixie)\r\n- Alpine 3.23\r\n- macOS 14.8.4 (Sonoma), 15.7.4 (Sequoia), 26.3 (Tahoe) - for both Intel and ARM\r\n\r\n### Security fixes\r\n- RediSearch/RediSearch#10073 Indexed value hashing is now collision-resistant, preventing HashDoS-style index degradation from adversarial input. (MOD-14459)\r\n- RediSearch/RediSearch#11202 Incomplete UTF-8 characters no longer reads out of bounds in indexed TEXT fields. (MOD-18088)\r\n\r\n### New Features\r\n\r\n- #15331 Compressed bitmaps — Integrated redis-roaring into Redis core for lower memory usage and faster bitmap operations. \r\nSpecial thanks to Antonio, the original creator of redis-roaring, for contributing this capability! https://redisroaring.com/redis-merge/#/1; \r\n- #15986 New command: `BITRANGEINTARRAY` equivalent to redis-roaring’s `R.RANGEINTARRAY`, to return set bit offsets within a specified range\r\n- #15938 Set expiration to individual set member; New commands: `SEXPIRE`,`SPEXPIRE`,`SEXPIREAT`,`SPEXPIREAT` to set expiration and `STTL`, `SPTTL`, `SEXPIRETIME`,`SPEXPIRETIME` to retrieve remaining TTLs or expiration timestamps\r\n- #15649 Bless keys: avoid eviction of specified keys; New command: `BLESS`\r\n- #15829 `CLUSTER MIGRATION STATUS` now reports progress for both the snapshot and incremental migration phases\r\n- #15556 `TLS` named groups can now be configured using `tls-groups`\r\n- RedisBloom/RedisBloom#1063 Count-min-sketch extensions: Added optional `CELL_SIZE` support to `CMS.INITBYDIM` and `CMS.INITBYPROB` for lower memory usage, negative increments in `CMS.INCRBY` to decrement counts, and cell size reporting in `CMS.INFO`\r\n- RedisJSON/RedisJSON#1640 Auto-create JSON deep path \r\n- RediSearch/RediSearch#10151 `EXPLAINSCORE` is now supported for `FT.HYBRID`. (MOD-10044)\r\n- RediSearch/RediSearch#11330 SQ8 new compression is now available for HNSW vector fields. (MOD-6132)\r\n- RediSearch/RediSearch#10247 `RETURN_STRICT` timeout handling is now enabled for local `FT.HYBRID` execution. (MOD-16492)\r\n- RediSearch/RediSearch#11278 `FT.ALTER` avoids unnecessary document reindexing during schema additions. (MOD-18171)\r\n- RediSearch/RediSearch#11384 Score/payload-only hash updates avoid reindexing. (MOD-18182)\r\n- RediSearch/RediSearch#11230 Hash documents are no longer re-indexed when no vector indexed field is touched. (MOD-17688)\r\n\r\n### Bug fixes\r\n- #15569 Changes made by `XDELEX DELREF` for already-deleted stream entries could fail to propagate to replicas or the AOF\r\n- #15508 Operations using random radix-tree traversal could behave incorrectly when starting from certain leaf nodes\r\n- #15604 Memory usage could be calculated incorrectly for hashes using shared templates\r\n- #15489 RDB files could fail to load after `XSETID` reduced a stream’s entries_added counter\r\n- #15626 `SET` could calculate an incorrect expiration time when given an excessively large relative `TTL`\r\n- #15628 Active defragmentation could incorrectly handle the shared-template registry used by compact hashes\r\n- #15530 After failover, a replica could remain connected to another replica instead of the new primary\r\n- #15733 Invalid cluster slot ranges could be accepted after being merged into a valid range\r\n- #15756 `RESTORE` could calculate an incorrect expiration time when given an excessively large relative `TTL`\r\n- #15699 Memory growth could be accounted for incorrectly when `SETBIT` or `BITFIELD` expanded a string\r\n- #15815 `XTRIM` could leave a stream in a state that prevented an RDB file containing it from loading\r\n- #15795 Clients could fail to receive a protocol error when a malformed command arrived across multiple network reads\r\n- #15875 `ARLASTITEMS` could omit elements appearing after a gap in an array\r\n- #15916 Data could be lost when a legacy AOF file was upgraded before loading completed\r\n- #15917 Hiredis clients on Linux could mishandle errors when establishing TCP connections\r\n- #15869 Redis could crash when a module thread paused I/O threads\r\n- #15468 - Pub/Sub subscriptions could remain active after the subscribing user’s channel permissions were revoked or the user was deleted, if the client had re-authenticated as another user.\r\n- #15623 Module actions scheduled by hash-field expiration notifications could be delayed after fields expired in the background\r\n- #15680 Data could be lost after a replica migrated to a different shard\r\n- #15587 `LMOVEM` could emit keyspace notifications inconsistent with those produced by `LMOVE`\r\n- #15695 Command side effects could be propagated to replicas or the AOF despite settings that should have excluded them\r\n- RediSearch/RediSearch#10872 Shard no longer crashes with SIGSEGV when `RESTORE` of a legacy `ft_index0` payload is issued outside an RDB load. (MOD-15685)\r\n- RediSearch/RediSearch#10728 GC timer arming off the main thread on ARM no longer causes random shard crashes after extended uptime. (MOD-17309)\r\n- RediSearch/RediSearch#10767 Server no longer crashes on writes when an index `FILTER` references no schema fields. (MOD-15592)\r\n- RediSearch/RediSearch#11303, RediSearch/RediSearch#11304, RediSearch/RediSearch#11308, RediSearch/RediSearch#11309, RediSearch/RediSearch#11310, RediSearch/RediSearch#11311 `FT.ALTER SCHEMA ADD` running concurrently with queries under `WORKERS>0` no longer crashes query execution across VECTOR, TAG, NUMERIC, GEO, ISMISSING, and GEOSHAPE nodes. (MOD-18356, MOD-18361, MOD-18366, MOD-18367, MOD-18368)\r\n- RediSearch/RediSearch#11474 `FT.AGGREGATE` with the numeric `SORTBY` optimizer no longer crashes or returns wrong results. (MOD-6967)\r\n- RediSearch/RediSearch#10209 Coordinator no longer crashes under RESP2 when `FT.PROFILE HYBRID` hits a return-strict timeout. (MOD-16396)\r\n- RediSearch/RediSearch#10145 TEXT PHONETIC matches now behave correctly when non-TEXT fields precede TEXT fields in the schema. (MOD-16304)\r\n- RediSearch/RediSearch#11262 `FT.AGGREGATE` cursor with `FILTER` now reports the correct result count. (MOD-18172)\r\n- RediSearch/RediSearch#11282 `FT.EXPLAIN` now renders a multi-word tag value as a single tag rather than an `INTERSECT`. (MOD-8666)\r\n- RediSearch/RediSearch#10768 `NOT` queries no longer leak excluded documents or drop results after a concurrent index change. (MOD-17394)\r\n- RediSearch/RediSearch#10637 Numeric index cardinality and bounds are now correct under float compression. (MOD-16877)\r\n- RediSearch/RediSearch#10704 Empty wildcard patterns no longer cause out-of-bounds writes or spurious empty-value matches. (MOD-17451)\r\n- RediSearch/RediSearch#10752 Wildcard `?` on `WITHSUFFIXTRIE` TEXT fields now matches per codepoint rather than per byte. (MOD-17476)\r\n- RediSearch/RediSearch#10112 Suffix-trie wildcard queries on TEXT fields are now case-insensitive. (MOD-16259)\r\n- RediSearch/RediSearch#11450 Matching literal `*` no longer hangs on the indexed string.\r\n- RediSearch/RediSearch#11267 Duplicate vector results are no longer returned during tiered indexing. (MOD-17795)\r\n- RediSearch/RediSearch#10731 `FT.SEARCH` on cluster now returns an error for invalid `LIMIT` arguments, matching standalone behavior. (MOD-12465)\r\n- RediSearch/RediSearch#10251 `FT.SEARCH` under `WORKERS>0` no longer returns a nil field-array for documents re-indexed mid-query. (MOD-16507)\r\n- RediSearch/RediSearch#10921 Sort keys with embedded NUL bytes are no longer truncated in replies.\r\n- RediSearch/RediSearch#9963 Trie `RangeIter` now preserves the excluded-empty lower bound. (MOD-15897)\r\n- RediSearch/RediSearch#10085 `RETURN_STRICT` safe-loader no longer deadlocks the GIL on client timeout. (MOD-16267)\r\n- RediSearch/RediSearch#11449 Index reference leak after queued search cancellation no longer occurs. (MOD-18682)\r\n- RediSearch/RediSearch#11369 Memory leaks after coordinator `SEARCH` cancellation no longer occur. (MOD-18548)\r\n- RediSearch/RediSearch#10110 `FT.HYBRID` cursor setup now has a bounded channel timeout. (MOD-16145)\r\n- RediSearch/RediSearch#10211, RediSearch/RediSearch#10745 `RETURN_STRICT` cursors are now depleted on timeout; strict-timed-out hybrid cursor cycles drop their cursors at cycle end. (MOD-16091, MOD-16991)\r\n- RediSearch/RediSearch#10947 Coordinator cursor memory is now capped via `INDEX_CURSOR_LIMIT`. (MOD-17479)\r\n- RediSearch/RediSearch#10766, RediSearch/RediSearch#10763 Cursor reads no longer time out against a deadline belonging to an earlier read, and now correctly reports a timeout that expires while iterators are revalidated. (MOD-17489, MOD-17488)\r\n- RediSearch/RediSearch#10993 RDB and replication payloads no longer leak a stray heap byte. (MOD-17800)\r\n- RediSearch/RediSearch#10074 `FT.HYBRID` now returns a stable RRF result order across cluster shards. (MOD-12438)\r\n- RediSearch/RediSearch#11027 Cluster TLS connections now use Redis node metadata, aligning with topology changes. (MOD-15869)\r\n- RediSearch/RediSearch#10380, RediSearch/RediSearch#10430 Cluster topology is now refreshed on topology-change events rather than by polling. (MOD-15868, MOD-15870)\r\n- RediSearch/RediSearch#10835 Coordinator fanout now preserves binary argument lengths.\r\n- RediSearch/RediSearch#11095 Replica stalls during `FT.DROPINDEX DD` are reduced.\r\n- RediSearch/RediSearch#10255 Blocked search clients no longer trigger eager query dumps. (MOD-16518)\r\n- RediSearch/RediSearch#10083 Internal query arguments missing during rolling upgrade are now tolerated. (MOD-16047)\r\n- RediSearch/RediSearch#10816 Forced GC now waits for a concurrent child process instead of skipping its cycle.\r\n- RediSearch/RediSearch#10958 Async disk read pool no longer spins when saturated; it blocks instead.\r\n- RediSearch/RediSearch#10646, RediSearch/RediSearch#10392 VectorSimilarity dependency refreshed to address unaligned metadata access on ARM/SVE paths. (MOD-15303, MOD-16696)\r\n- RediSearch/RediSearch#10352 `FT.PROFILE ON_TIMEOUT FAIL` now reports a pre-execution timeout as a warning rather than an error. (MOD-16660)\r\n- RediSearch/RediSearch#10870 Crash reports now include in-flight coordinator aggregate, hybrid, and cursor-read queries. (MOD-16992)\r\n- RediSearch/RediSearch#11089 Debug aggregate request synchronization no longer crashes. (MOD-17616)\r\n- RediSearch/RediSearch#10063 `COLLECT LIMIT` now honors the configurable `search-max-aggregate-results`\r\n- RedisJSON/RedisJSON#1636 Fixed array-index normalization overflow for extreme negative indexes, including i64::MIN, affecting commands such as `JSON.ARRTRIM`\r\n- RedisJSON/RedisJSON#1648 Corrected `JSON.MGET` key-spec metadata to identify all key arguments and exclude the trailing JSONPath argument.\r\n- RedisJSON/RedisJSON#1670 Fixed downstream compilation when using redis_json_module_create! with the as-library feature and the new RDB depth configuration\r\n- RedisBloom/RedisBloom#1035 TDIGEST.QUANTILE, TDIGEST.CDF, and TDIGEST.TRIMMED_MEAN could return NaN for a sketch containing exactly one observation\r\n- RedisBloom/RedisBloom#1053 RDB loading and RESTORE did not consistently reject invalid numeric values, allocation sizes, serialized counts, or inconsistent metadata in Bloom filters, Count-Min Sketches, Top-K sketches, and t-digests; Bloom filter growth also lacked overflow checks\r\n- RedisBloom/RedisBloom#1053 Top-K sketches containing nonempty items with zero counts or empty-string items with nonzero counts could be restored incorrectly\r\n- RedisBloom/RedisBloom#1067 Bloom filters with excessive hash-function counts could be accepted during loading and restoration, including through BF.LOADCHUNK\r\n- RedisBloom/RedisBloom#1062 CMS.MERGE key metadata did not correctly identify the destination and all source keys, affecting cluster slot validation\r\n- RedisBloom/RedisBloom#1071 CF.COMPACT command metadata was missing its argument count and key specification\r\n\r\n### Performance and resource utilization improvements\r\n\r\n- #15618 Batch updates to hashes using shared templates now run more efficiently\r\n- #15018 Supported x86 systems now use the processor-based monotonic clock by default, with runtime calibration to reduce timing overhead\r\n- #15782 RDB and AOF loading now provides sequential-read hints to the operating system to improve loading efficiency\r\n- RediSearch/RediSearch#10169 Searches on indexes using field-level expiration (`HEXPIRE`) are faster. (MOD-16350)\r\n- RediSearch/RediSearch#10981, RediSearch/RediSearch#11065 Coordinator field lookup and row-reply serialization overhead is reduced. (MOD-17924)\r\n- RediSearch/RediSearch#11055, RediSearch/RediSearch#11056, RediSearch/RediSearch#11057 Cluster reply conversion, result destruction, and `GROUPBY` cleanup have reduced overhead. (MOD-17908, MOD-17909, MOD-17910)\r\n- RediSearch/RediSearch#11507, RediSearch/RediSearch#11506 Query replies now format integral numeric values without `snprintf` and declare reply collection lengths up front. (MOD-18800, MOD-18799)\r\n- RediSearch/RediSearch#11509 Hash field loading for `RETURN` and `LOAD` no longer requires per-field allocations. (MOD-18811)\r\n- RediSearch/RediSearch#10246 Concurrent writes are now allowed during vector range queries. (MOD-16437)\r\n- RediSearch/RediSearch#10515 Coordinator requests are now allocated on the main thread, removing `CoordRequestCtx`. (MOD-16990)\r\n- RediSearch/RediSearch#11018 Query usage is now separated from administrative index operations. (MOD-17536)\r\n- RediSearch/RediSearch#10066 Shard response barrier removed in favor of async iterator depletion callback for `FT.AGGREGATE WITHCOUNT`. (MOD-16210)\r\n- RedisJSON/RedisJSON#1645 More accurate memory usage reporting for shared strings: Memory usage now accounts for each reference’s proportional share of a shared string’s allocation, including its header and padding, instead of charging the full allocation to every reference\r\n- J1660 Reduced object memory consumption: JSON parsing now uses compact object allocation to reduce the actual memory needed to store JSON objects \r\n- RedisJSON/RedisJSON#1661 Improved JSONPath parsing and evaluation by reducing parser backtracking, temporary allocations, and repeated traversal. Optimizations include caching root-path operands across filter candidates, stopping existence checks at the first match, and reducing overhead in regex matching and string comparisons\r\n- RedisJSON/RedisJSON#1631 Improved typed-array element access through direct indexing, avoiding repeated iteration and quadratic work during full indexed scans \r\n- RedisBloom/RedisBloom#1049 Improved t-digest compression performance for inputs containing many duplicate values. Sorting is now bounded to O(n log n), avoiding quadratic behavior on pathological inputs\r\n\r\n### Configuration parameters\r\n\r\n- Redis-roaring:`bitmap-default-roaring` - to enable the new roaring bitmaps type, disabled by default \r\n- RedisJSON/RedisJSON#1657 Configurable RDB depth validation: Added `json-legacy-rdb-depth-limit`, disabled by default, to enforce a maximum nesting depth of 128 when loading JSON from RDB or through RESTORE\r\n- RedisJSON/RedisJSON#1640 Added`json-auto-create-deep-paths` and is disabled by default and can only be configured at load time. Use the same value on every node of a shard and when replaying AOF files, because differing values can cause data divergence\r\n\r\n## Metrics\r\n\r\n- #15374 `INFO` keysizes histograms now include streams, providing visibility into stream key sizes\r\n- #15682 Streams observability – Added `INFO STREAMS` with per-database histograms of consumer groups per stream, pending entries per group, and consumers per group. Enable with stream-stats yes (disabled by default)\r\n- RediSearch/RediSearch#10097 `FT.INFO` now exposes the default `EF_RUNTIME`. (MOD-16147)\r\n- RediSearch/RediSearch#10107 Disk GC `bytes_collected` and cycle stats are now reported in `FT.INFO`. (MOD-14621)\r\n- RediSearch/RediSearch#10464 `FT.INFO` on coordinator now aggregates per-field disk metrics via the reducer. (MOD-14859)\r\n- RediSearch/RediSearch#10204 Redis `INFO` now breaks down query timeout metrics by pipeline stage. (MOD-13192)\r\n- RediSearch/RediSearch#11521 Index metrics are no longer collected for unrelated `INFO` sections. (MOD-18033)\r\n- RediSearch/RediSearch#10536 `FT.PROFILE` loader-field timing resolution is improved. (MOD-17132)\r\n\r\n### Behavior changes\r\n\r\n- RediSearch/RediSearch#10109 `FT.CREATE` rejects `RERANK` on HNSW vector fields in RAM mode. (MOD-16015)\r\n- RediSearch/RediSearch#10200 Disk indexes reject `DIALECT 4` and `WITHOUTCOUNT`. (MOD-15997)\r\n- RediSearch/RediSearch#10082 `COLLECT` requires an `@` prefix for field names. (MOD-16233)\r\n- RediSearch/RediSearch#11106 JSON `HIGHLIGHT`/`SUMMARIZE` fields with multi-value JSONPath are now rejected. (MOD-16530)\r\n- RediSearch/RediSearch#10208 Non-cacheable commands are now marked with `dont_cache`. (MOD-16175)\r\n- RediSearch/RediSearch#10699 Numeric command arguments are now strictly parsed. (MOD-17409)\r\n- RediSearch/RediSearch#11335 Search module now requires Redis 8.9.241 or newer to load. (MOD-15868)\r\n- RedisBloom/RedisBloom#1063 Rejected `CMS.INCRBY` item updates now leave counters and the total count unchanged instead of saturating counters on overflow. Multi-item commands can still partially succeed.\r\n- `RedisBloom/RedisBloom#1063 CMS.MERGE` now requires matching cell sizes across the destination and all sources.\r\n\r\n### Modules API\r\n\r\n- #15517 Modules can now retrieve a cluster node’s TLS port using the new REDISMODULE_NODE_PORT_TLS flag in RM_GetClusterNodeInfo()\r\n- RedisJSON/RedisJSON#1623 Added `getWithPath` in shared API V9 to evaluate a precompiled JSONPath, allowing callers to compile a path once and reuse it across documents. \r\n- RedisJSON/RedisJSON#1666 Added `pathParseNoErrorMsg` in shared API V10 to compile JSONPaths without a Redis context or an allocated error message. Returns a compiled handle on success or NULL on failure. \r\n- RedisJSON/RedisJSON#1653 Made pre-command hooks optional and allowed hook errors to abort JSON commands before execution. Hooks now return `RedisResult<()>`; shared C API calls continue to ignore hook errors.\r\n- RedisJSON/RedisJSON#1640 Extended the Rust Manager interface with clone_value and create_object to support construction of missing paths. Custom implementations must implement these methods and satisfy the new `Borrow<Self::V>` requirement for owned values.",
       "reactions": {
         "url": "https://api.github.com/repos/redis/redis/releases/427858412/reactions",
-        "total_count": 5,
+        "total_count": 6,
         "+1": 0,
         "-1": 0,
         "laugh": 0,
-        "hooray": 5,
+        "hooray": 6,
         "confused": 0,
         "heart": 0,
         "rocket": 0,
@@ -1125,7 +1125,7 @@
           "state": "uploaded",
           "size": 21647086,
           "digest": "sha256:5e0c00ed77f789fb1a4a30f1fbb58a793cc88c41c0f11f0e38e1b4f192991188",
-          "download_count": 3200,
+          "download_count": 3280,
           "created_at": "2026-10-26T12:00:44Z",
           "updated_at": "2026-10-26T12:00:45Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10.3/redis-full.tar.gz"
@@ -1480,7 +1480,7 @@
           "state": "uploaded",
           "size": 21645437,
           "digest": "sha256:ae6973de9b6ad8e6cf21b1e764abccab59200689af6aabce10d4cf6bbb2e253f",
-          "download_count": 4428,
+          "download_count": 4487,
           "created_at": "2026-09-17T15:08:26Z",
           "updated_at": "2026-09-17T15:08:27Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10.2/redis-full.tar.gz"
@@ -1751,7 +1751,7 @@
           "state": "uploaded",
           "size": 21568864,
           "digest": "sha256:e5cae2686231290bf55ae5cc4da01e646c3424233cae7618ebf3a64250ef1583",
-          "download_count": 3169,
+          "download_count": 3226,
           "created_at": "2026-08-17T16:46:00Z",
           "updated_at": "2026-08-17T16:46:02Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10.1/redis-full.tar.gz"
@@ -2148,7 +2148,7 @@
           "state": "uploaded",
           "size": 21550622,
           "digest": "sha256:021973d690498682372505c8c0da934e010eb5ae7db9438dcf5a6d78a9e6a5b8",
-          "download_count": 1412,
+          "download_count": 1421,
           "created_at": "2026-07-29T17:22:01Z",
           "updated_at": "2026-07-29T17:22:06Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10.0/redis-full.tar.gz"
@@ -2557,7 +2557,7 @@
           "state": "uploaded",
           "size": 21467610,
           "digest": "sha256:49d1a3652aeac5674b43a43a16b6dba49bb40dd840beb61ec1d940958fefd9a6",
-          "download_count": 155,
+          "download_count": 157,
           "created_at": "2026-07-20T18:24:59Z",
           "updated_at": "2026-07-20T18:25:00Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10-rc2/redis-full.tar.gz"
@@ -2636,7 +2636,7 @@
           "state": "uploaded",
           "size": 21460995,
           "digest": "sha256:9bf72150a9ec2415227bbaaf533348afcb3fe331b3caf9d30547b3ef752600f4",
-          "download_count": 88,
+          "download_count": 90,
           "created_at": "2026-07-20T15:12:19Z",
           "updated_at": "2026-07-20T15:12:20Z",
           "browser_download_url": "https://github.com/redis/redis/releases/download/8.10-rc1/redis-full.tar.gz"

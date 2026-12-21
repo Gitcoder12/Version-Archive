@@ -1,7 +1,7 @@
 {
   "software": "Ansible",
   "repository": "ansible/ansible",
-  "fetched_at": "2026-12-14T19:43:37Z",
+  "fetched_at": "2026-12-21T10:56:11Z",
   "release_count": 283,
   "releases": [
     {
@@ -47,11 +47,11 @@
       "body": "# Changelog\r\n\r\nSee the [full changelog](https://github.com/ansible/ansible/blob/v2.22.1/changelogs/CHANGELOG-v2.22.rst) for the changes included in this release.\r\n\r\n# Release Artifacts\r\n* Built Distribution: [ansible_core-2.22.1-py3-none-any.whl](https://files.pythonhosted.org/packages/75/51/ec2ef298431b275eb26f206f71a2b8cb1bb43e83649cdbc1f6ef7ad3f459/ansible_core-2.22.1-py3-none-any.whl) - &zwnj;2478965 bytes\r\n  * 12faa3d9d61e4334bc8b38be6bb896196feafd240778c119f31e901329a79b59 (SHA256)\r\n* Source Distribution: [ansible_core-2.22.1.tar.gz](https://files.pythonhosted.org/packages/a0/ab/738458619153c2bd32a8d1c6da68530c1092151a3016f0879ea34998644a/ansible_core-2.22.1.tar.gz) - &zwnj;3484760 bytes\r\n  * 6e6d1a811f23e811b3279ffc18d856a885647402f60d342276885ba9d5e70475 (SHA256)",
       "reactions": {
         "url": "https://api.github.com/repos/ansible/ansible/releases/463809865/reactions",
-        "total_count": 6,
+        "total_count": 7,
         "+1": 0,
         "-1": 0,
         "laugh": 0,
-        "hooray": 6,
+        "hooray": 7,
         "confused": 0,
         "heart": 0,
         "rocket": 0,

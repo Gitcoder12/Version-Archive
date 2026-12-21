@@ -1,7 +1,7 @@
 {
   "software": "Terraform",
   "repository": "hashicorp/terraform",
-  "fetched_at": "2026-12-14T19:44:55Z",
+  "fetched_at": "2026-12-21T10:57:26Z",
   "release_count": 454,
   "releases": [
     {
@@ -21655,7 +21655,7 @@
           "state": "uploaded",
           "size": 8688688,
           "digest": null,
-          "download_count": 48,
+          "download_count": 50,
           "created_at": "2016-01-27T22:59:43Z",
           "updated_at": "2016-01-27T22:59:50Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.10/terraform-v0.6.10-src.tar.gz"
@@ -21734,7 +21734,7 @@
           "state": "uploaded",
           "size": 8474600,
           "digest": null,
-          "download_count": 66,
+          "download_count": 68,
           "created_at": "2016-01-08T18:52:18Z",
           "updated_at": "2016-01-08T18:52:22Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.9/terraform-v0.6.9-src.tar.gz"
@@ -21813,7 +21813,7 @@
           "state": "uploaded",
           "size": 6879552,
           "digest": null,
-          "download_count": 61,
+          "download_count": 62,
           "created_at": "2015-12-02T15:54:59Z",
           "updated_at": "2015-12-02T15:55:04Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.8/terraform-v0.6.8-src.tar.gz"
@@ -21892,7 +21892,7 @@
           "state": "uploaded",
           "size": 6881758,
           "digest": null,
-          "download_count": 52,
+          "download_count": 53,
           "created_at": "2015-11-23T21:00:39Z",
           "updated_at": "2015-11-23T21:00:42Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.7/terraform-v0.6.7-src.tar.gz"
@@ -21971,7 +21971,7 @@
           "state": "uploaded",
           "size": 6508501,
           "digest": null,
-          "download_count": 79,
+          "download_count": 80,
           "created_at": "2015-10-23T15:49:21Z",
           "updated_at": "2015-10-23T15:49:26Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.6/terraform-v0.6.6-src.tar.gz"
@@ -22050,7 +22050,7 @@
           "state": "uploaded",
           "size": 6482354,
           "digest": null,
-          "download_count": 35,
+          "download_count": 36,
           "created_at": "2015-10-21T16:36:04Z",
           "updated_at": "2015-10-21T16:36:09Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.5/terraform-v0.6.5-src.tar.gz"
@@ -22129,7 +22129,7 @@
           "state": "uploaded",
           "size": 6283479,
           "digest": null,
-          "download_count": 54,
+          "download_count": 55,
           "created_at": "2015-10-15T17:47:22Z",
           "updated_at": "2015-10-15T17:47:25Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.4/terraform-v0.6.4-src.tar.gz"
@@ -22208,7 +22208,7 @@
           "state": "uploaded",
           "size": 6121963,
           "digest": null,
-          "download_count": 86,
+          "download_count": 87,
           "created_at": "2015-08-11T16:22:21Z",
           "updated_at": "2015-08-11T16:22:23Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.3/terraform-v0.6.3-src.tar.gz"
@@ -22287,7 +22287,7 @@
           "state": "uploaded",
           "size": 6123249,
           "digest": null,
-          "download_count": 49,
+          "download_count": 50,
           "created_at": "2015-08-06T19:32:48Z",
           "updated_at": "2015-08-06T19:32:50Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.2/terraform-v0.6.2-src.tar.gz"
@@ -22366,7 +22366,7 @@
           "state": "uploaded",
           "size": 6009247,
           "digest": null,
-          "download_count": 41,
+          "download_count": 42,
           "created_at": "2015-07-20T20:57:44Z",
           "updated_at": "2015-07-20T20:57:46Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.1/terraform-v0.6.1-src.tar.gz"
@@ -22445,7 +22445,7 @@
           "state": "uploaded",
           "size": 6027351,
           "digest": null,
-          "download_count": 202,
+          "download_count": 204,
           "created_at": "2015-06-30T22:05:06Z",
           "updated_at": "2015-06-30T22:05:16Z",
           "browser_download_url": "https://github.com/hashicorp/terraform/releases/download/v0.6.0/terraform-v0.6.0-src.tar.gz"
