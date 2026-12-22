@@ -82,3 +82,17 @@ MIT. See [LICENSE](LICENSE).
 - [Empirical Software Engineering](https://link.springer.com/journal/10664) — evidence about software development and evolution.
 
 **Evidence rule:** preserve original release URLs, tags, timestamps and source-provider provenance. Release-note keyword comparisons are navigation aids, not semantic proof of code changes or software quality.
+
+## Engineering magazines & software research journals
+
+**Engineering and practitioner magazines**
+- [ACM Queue](https://queue.acm.org/) — software systems, release engineering and reliability.
+- [IEEE Spectrum](https://spectrum.ieee.org/) — computing platforms and technology evolution.
+- [Communications of the ACM](https://cacm.acm.org/) — computing research and professional practice.
+
+**Peer-reviewed research**
+- [Journal of Open Source Software](https://joss.theoj.org/) — peer-reviewed research software.
+- [SoftwareX](https://www.sciencedirect.com/journal/softwarex) — software contributions and research tools.
+- [Empirical Software Engineering](https://link.springer.com/journal/10664) — evidence about software development and evolution.
+
+**Evidence rule:** preserve original release URLs, tags, timestamps and source-provider provenance. Release-note keyword comparisons are navigation aids, not semantic proof of code changes or software quality.
