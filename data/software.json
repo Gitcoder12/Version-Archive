@@ -314,10 +314,10 @@
     "slug": "ubuntu",
     "category": "Operating Systems",
     "description": "Linux distribution for desktops and servers.",
-    "repository": "canonical/ubuntu",
+    "repository": "",
     "website": "https://ubuntu.com/",
     "icon": "◉",
-    "releasesUrl": "https://github.com/canonical/ubuntu/releases"
+    "releasesUrl": "https://releases.ubuntu.com/"
   },
   {
     "name": "Visual Studio Code",
