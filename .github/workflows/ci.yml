@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python verification tools
+        run: python -m pip install --upgrade ruff mypy pytest
+
+      - name: Lint and typecheck Python
+        run: |
+          ruff check scripts tests
+          mypy --strict scripts tests
+
+      - name: Validate software catalogue
+        run: python scripts/refresh_releases.py --validate-only
+
+      - name: Run Python tests
+        run: pytest -v
+
+      - name: Syntax check and test JavaScript
+        run: |
+          node --check assets/app.js
+          node --test tests/app.test.mjs
